@@ -23,7 +23,7 @@
 
 .tooltip__text {
   display: none;
-  max-width: 160px;
+  width: 160px;
   padding: 8px;
   color: var(--color-secondary);
   background-color: var( --color-tertiary);
