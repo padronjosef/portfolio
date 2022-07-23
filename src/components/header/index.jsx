@@ -8,7 +8,7 @@ export function Header() {
   const { language: { header }, showHeader, toogleHeader } = useContext(appContext);
   const { logo, resume, moon, sun } = header;
 
-  const icon = getTheme() === 'dark' ? moon : sun
+  const icon = getTheme() === 'dark' ? moon : sun;
 
   return (
     <header
