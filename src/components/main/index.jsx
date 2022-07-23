@@ -1,10 +1,11 @@
-import React from 'react';
-import DB from '../../DB';
+import React, { useContext } from 'react';
+import { appContext } from '/src/context';
 import { Animation } from '../helpers';
 import './style.scss';
 
-export function Main () {
-  const { span, name, quote, message } = DB.main;
+export function Main() {
+  const { language: { main } } = useContext(appContext);
+  const { span, name, quote, message } = main;
 
   return (
     <Animation id='Main' className='main section hero'>

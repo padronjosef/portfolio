@@ -38,11 +38,22 @@ html {
 }
 
 body {
+  overflow-x: hidden;
   font-family: var(--font-primary);
   line-height: 1;
   color: var(--color-secondary);
   counter-reset: section-counter;
   background: var(--color-background-primary);
+
+  &::-webkit-scrollbar {
+		background-color: var(--color-background-secondary);
+		width: 8px;
+	}
+
+	&::-webkit-scrollbar-thumb {
+		background-color: var(--color-primary) ;
+		border-radius: 5px;
+	}
 }
 
 .theme {

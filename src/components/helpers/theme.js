@@ -15,7 +15,7 @@ export function fadeInAnimation() {
 }
 
 export function toogleTheme() {
-  const newTheme = getTheme() === 'dark' ? 'light' : 'dark'
+  const newTheme = getTheme() === 'dark' ? 'less-dark-theme' : 'dark'
 
   setTheme(newTheme)
   fadeInAnimation()
@@ -23,7 +23,7 @@ export function toogleTheme() {
 
 (function () {
   // default preferred browser theme
-  const preferredTheme = window.matchMedia('(prefers-color-scheme: light)').matches && 'light'
+  const preferredTheme = window.matchMedia('(prefers-color-scheme: less-dark-theme)').matches && 'less-dark-theme'
 
   // Set the theme between the chosen one, preferred browser one or "dark" by default
   setTheme(getTheme() || preferredTheme || 'dark')

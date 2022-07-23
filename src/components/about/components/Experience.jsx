@@ -1,8 +1,8 @@
-import React, { Fragment } from 'react';
-import DB from '../../../DB';
+import React, { Fragment, useContext } from 'react';
+import { appContext } from '/src/context';
 
-export function Experience ({ setExperience }) {
-  const { jobs } = DB.about
+export function Experience({ setExperience }) {
+  const { language: { about: { jobs } } } = useContext(appContext);
 
   const handleClick = item => () => setExperience(item)
 

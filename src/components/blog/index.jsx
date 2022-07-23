@@ -1,33 +1,33 @@
-import React, { useState } from 'react';
-import DB from '../../DB';
+import React, { useState, useContext, useEffect } from 'react';
+import { appContext } from '/src/context';
 import { Animation, BtnShow } from '../helpers';
 import { Article } from './components/Article';
 import './style.scss';
 
-export function Blog () {
-  const { blog: {title, articles} } = DB;
-  const innerWidth = window.innerWidth > 768;
-  const blogArtciles = articles;
+export function Blog() {
+  const { isDesktop, language: { blog, header } } = useContext(appContext);
+  const { title, articles } = blog;
 
-  const articlesToRender = innerWidth ? blogArtciles.slice(0, 3) : blogArtciles.slice(0, -1);
-  const inititalState = articlesToRender;
+  const articlesToRender = isDesktop ? articles?.slice(0, 3) : articles?.slice(0, -1)
 
-  const [count, setCount] = useState(inititalState);
+  const [totalToRender, setTotalToRender] = useState(articlesToRender);
 
-  const total = count.length;
-  const minimum = inititalState.length;
+  const total = totalToRender?.length;
+  const minimum = articlesToRender?.length;
 
-  const hadlerClick = () => total === minimum ? setCount(blogArtciles) : setCount(inititalState)
+  useEffect(() => { setTotalToRender(articlesToRender) }, [isDesktop])
+
+  const hadlerClick = () => total === minimum ? setTotalToRender(articles) : setTotalToRender(articlesToRender)
 
   return (
-    <Animation id='Blog' className='blog section'>
+    <Animation id={header.sections[5]} className='blog section'>
       <h2>{title}</h2>
-      <Article totalToRender={count} />
-      {innerWidth && (
+      <Article totalToRender={totalToRender} />
+      {isDesktop && (
         <BtnShow
           minimun={3}
           total={total}
-          value='articles'
+          value={articles.length}
           onClick={hadlerClick}
         />
       )}

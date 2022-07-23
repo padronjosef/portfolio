@@ -1,7 +1,8 @@
-export const enLang  = {
+export const enLang = {
   email: 'josepadron.go@gmail.com',
+  ViewMore: 'View all',
   header: {
-    sections: ['', 'Main', 'About', 'Stack', 'Portfolio', 'Blog', 'Studies', 'Footer'],
+    sections: ['', 'Main', 'About', 'Stack', 'Portfolio', 'Blog', 'Studies', 'Contact'],
     logo: {
       img: 'https://raw.githubusercontent.com/padronjosef/Portfolio-Assets/main/logo-gaiden.png',
       alt: 'logo Gaiden',
@@ -18,22 +19,35 @@ export const enLang  = {
       url: 'https://github.com/padronjosef/Portfolio-Assets/raw/main/HV%20Jose%20Padron.pdf',
       text: 'Resume',
     },
+    resume: {
+      url: 'https://github.com/padronjosef/Portfolio-Assets/raw/main/HV%20Jose%20Padron.pdf',
+      text: 'Resume',
+    },
+    english: {
+      url: "https://raw.githubusercontent.com/padronjosef/Portfolio-Assets/main/english.png",
+      text: "English"
+    },
+    spanish: {
+      url: "https://raw.githubusercontent.com/padronjosef/Portfolio-Assets/main/spanish.png",
+      text: "Spanish"
+    },
+    changeLanguage: 'Change language'
   },
   main: {
-    span: 'hello, my name is',
+    span: 'Hello, my name is',
     name: 'Jose Padron',
     quote: 'Fake it until you make it',
-    message: 'Frontend Developer based in Bogota. CO. I Enjoy bulding web aplications, My goal is being a tech lead in web development.',
+    message: 'Frontend & React Native Developer. I Enjoy bulding web aplications, My goal is being a tech lead (TL) in web development.',
   },
   about: {
     summary: {
       title: 'A short summary about me',
-      name: "Hello there! I'm Jose, a Frontend Developer based in Bogota. CO.",
+      name: "Hello there! I'm Jose, Frontend & React Native Developer.",
       description: 'I Enjoy bulding web aplications, My goal is being a tech lead in web development. Shortly after I finished my electronic engineering career, I started my journey in the tech industry having some failures and much more accomplishments, ',
       footer: "But always working hard to constantly better myself and write great code. I'm a space and videogame fanatic, a retired pianist and a PC hardware lover.",
       subTitle: "This is where I've worked",
       storyLink: 'https://platzi.com/blog/mi-camino-a-platzi/',
-      readHere: 'you can read my story here.',
+      readHere: 'You can read my story here.',
     },
     jobs: [
       {
@@ -42,7 +56,7 @@ export const enLang  = {
         positions: [
           {
             title: 'Frontend Developer',
-            description: 'Currently working on the SaaS project, running on React.js and Backbone, Zustand, Node.js and Mongo DB, styled components, less and tachyons.',
+            description: 'Currently working on the React Native App and the SaaS project, running on JavaScript (ECMAScript 6+) and React.js, Backbone.js, Zustand, Node.js and Mongo DB, styled components, less and tachyons.',
           }
         ],
       },
@@ -56,7 +70,7 @@ export const enLang  = {
           },
           {
             title: 'Community Relations',
-            description: 'Student Coaching, Creating learning paths, Customer Experience and Training peers.'
+            description: 'Coaching, customer experience and providing training to the work team.'
           }
         ],
       },
@@ -66,7 +80,7 @@ export const enLang  = {
         positions: [
           {
             title: 'Fullstack Web Developer',
-            description: 'Development Web application and SPAs using JavaScript, CSS and React.js, Deploy of developments in GitHub and GIT Pages and designing web interfaces using adobe XD.',
+            description: 'Development Web application and SPAs using JavaScript (ECMAScript 6+), React.js, CSS, making deploys in GitHub, Cloundflare, Netlify and designing web interfaces using Adobe XD.'
           }
         ],
       },
@@ -76,7 +90,7 @@ export const enLang  = {
         positions: [
           {
             title: 'Co-founder & CEO',
-            description: 'My first steps as a designer, I created graphic assets and Develop landing pages.',
+            description: 'My first steps as a designer. I created graphic assets with adobe XD and Figma'
           }
         ],
       },
@@ -86,14 +100,14 @@ export const enLang  = {
         positions: [
           {
             title: 'Computer Asistant',
-            description: 'My firsts steps as a frontend developer. I created landing pages using javascript vanilla, html and css.',
+            description: 'My firsts steps as a frontend developer. I created landing pages using javascript vanilla, html and css.'
           }
         ],
       },
     ]
   },
   stack: {
-    title: "All the technologies I've use",
+    title: "Some of the technologies I've use",
     icons: [
       {
         name: 'React',
@@ -188,16 +202,15 @@ export const enLang  = {
     ],
   },
   portfolio: {
-    title: "Some Things I've Built",
+    title: "Some of the projects I've Built",
     sections: ['Code', 'UI/UX', 'Designs'],
     behance: 'https://www.behance.net/gallery/110691601/Platzi-OpenGrafts',
-    ViewMore: 'View them all',
     projects: [
       {
         name: 'React portfolio',
         github: 'https://github.com/padronjosef/Portfolio-React',
         demo: 'https://padronjose.com',
-        description: "Made from scratch with React.js, Sass, Webpack, AOS and GH-Pages, it is a project on continuous development because I'm always implementing all the new technologies and techniques that I'm learning on it.",
+        description: "Made from scratch with React.js, Sass, Webpack, AOS, Cloudflare and Netlify. It is a project on continuous development because I'm always implementing all the new technologies and techniques that I'm learning on it.",
         stack: 'React, Sass, webpack',
         img: 'https://raw.githubusercontent.com/padronjosef/Portfolio-Assets/main/code/portfolio-react.webp',
       },
@@ -205,7 +218,7 @@ export const enLang  = {
         name: 'Sneak Creative',
         github: 'https://github.com/padronjosef/Sneak-Creative',
         demo: 'https://padronjosef.github.io/Sneak-Creative/',
-        description: 'Technical test where I was challenged to develop an interface using a pregiven design and consuming the api of unsplash without using any kind of library or framework.',
+        description: 'Technical test where I was challenged to develop an interface using a pregiven design and consuming the api of Unsplash without using any kind of library or framework.',
         stack: 'Unsplash API, ES6+',
         img: 'https://raw.githubusercontent.com/padronjosef/Portfolio-Assets/main/code/Sneak%20Creative.webp',
       },
@@ -221,7 +234,7 @@ export const enLang  = {
         name: 'CRUD Management',
         github: 'https://github.com/padronjosef/React-Badges',
         demo: 'https://github.com/padronjosef/React-Badges',
-        description: 'CRUD app where I used React.js and Json Fake API to simulate the landing page of a fictitious react event.',
+        description: 'CRUD app where I used React.js and Json Fake API to simulate the landing page of a fictitious React event.',
         stack: 'React, Fake Api, CRUD',
         img: 'https://raw.githubusercontent.com/padronjosef/Portfolio-Assets/main/code/react-badges.webp',
       },
@@ -432,68 +445,69 @@ export const enLang  = {
     ],
   },
   blog: {
-    title: "Things I've Written To The Internet",
+    title: "All the articles I've written",
     articles: [
       {
         img: 'https://raw.githubusercontent.com/padronjosef/Portfolio-Assets/main/blog/rubik.webp',
         link: 'https://platzi.com/blog/7-pasos-para-resolver-y-memorizar-el-algoritmo-del-cubo-de-rubbik/',
         time: '2020',
-        title: 'Cubo Rubik',
-        paragraph: '¿Sabías que a Erno Rubik, inventor del cubo, le tomó 1 mes resolver su propio rompecabezas? Esto es porque existen 43 252 003 274 489 856 000 de posibles combinaciones',
+        title: "Rubik's cube",
+        paragraph: 'Did you know that Erno Rubik, inventor of the cube, took 1 month to solve his own puzzle? This is because there are 43,252,003,274,489,856,000 possible combinations.',
       },
       {
         img: 'https://raw.githubusercontent.com/padronjosef/Portfolio-Assets/main/blog/mas%20rapido%20Todo%20sobre%20tu%20CPU.webp',
         link: 'https://platzi.com/blog/fundamiento-cpu/',
         time: '2020',
-        title: '¿Computador Lento?',
-        paragraph: 'En este artículo vas aprender el funcionamiento de un procesador de manera sencilla y rápida. Aunque las computadoras y los teléfonos son ya parte de nuestro día a día',
+        title: 'Slow Computer?',
+        paragraph: 'In this article you will learn how a processor works in a simple and fast way. Although computers and telephones are already part of our daily lives.',
       },
       {
         img: 'https://raw.githubusercontent.com/padronjosef/Portfolio-Assets/main/blog/Git%20y%20GitHub.webp',
         link: 'https://medium.com/@padronjosef/entiende-git-y-github-de-una-vez-f24178ecaf1c',
         time: '2019',
         title: 'Git & GitHub',
-        paragraph: 'Para resumir Git es un sistema de control de versiones. Es solo una manera elegante de decir que en vez de guardar una versión de cada archivo, guarda solo los',
+        paragraph: "To summarize Git is a version control system. It's just a fancy way of saying that instead of saving one version of each file, save only the",
       },
       {
         img: 'https://raw.githubusercontent.com/padronjosef/Portfolio-Assets/main/blog/Mi%20camino%20a%20Platzi.webp',
         link: 'https://platzi.com/blog/mi-camino-a-platzi/',
         time: '2020',
-        title: 'Mi Camino A Platzi',
-        paragraph: 'Recientemente cumpli mi primer año en Platzi y quiero compartir con ustedes cómo ha sido mi historia estos últimos 3 años en Colombia y cómo me reinventé para poder',
+        title: 'My Way To Platzi',
+        paragraph: 'I recently completed my first year at Platzi and I want to share with you what my story has been like these last 3 years in Colombia and how I reinvented myself to be able to',
       },
       {
         img: 'https://raw.githubusercontent.com/padronjosef/Portfolio-Assets/main/blog/haz%20felices%20a%20tus%20usuarios.webp',
         link: 'https://platzi.com/blog/haz-felices-a-tus-usuarios/',
         time: '2020',
-        title: 'Haz Felices A Tus Usuarios',
-        paragraph: 'Quizás creas que esta es otra charla de cómo ser bueno en una habilidad con la que pocas personas nacen pero no, dar un buen soporte y hacer felices a tus usuarios es',
+        title: 'Make Your Users Happy',
+        paragraph: 'You may think that this is another talk about how to be good at a skill that few people are born with but not, giving good support and making your users happy is',
       },
       {
         img: 'https://raw.githubusercontent.com/padronjosef/Portfolio-Assets/main/blog/videojuegos%202.webp',
         link: 'https://platzi.com/blog/gaming-news/',
         time: '2020',
         title: 'Gaming News 1',
-        paragraph: 'Ya tenemos las reviews y especificaciones de los nuevos procesadores Intel, si bien sigue utilizando la tecnología de 14nm, vienen con muchas mejoras con respecto a la',
+        paragraph: 'We already have the reviews and specifications of the new Intel processors, although they continue to use 14nm technology, they come with many improvements with respect to the',
       },
       {
         img: 'https://raw.githubusercontent.com/padronjosef/Portfolio-Assets/main/blog/videojuegos%201.webp',
         link: 'https://platzi.com/blog/noticias-videojuegos/',
         time: '2020',
         title: 'Gaming News 2',
-        paragraph: 'Si creías que el desarrollo de hardware se iba a detener por la pandemia, Intel y AMD tienen mucho que contarnos. En este post exploraremos cómo la industria del gaming',
+        paragraph: 'If you thought that hardware development was going to stop due to the pandemic, Intel and AMD have a lot to tell us. In this post we will explore how the gaming industry',
       },
       {
         img: 'https://raw.githubusercontent.com/padronjosef/Portfolio-Assets/main/blog/platzi-recap.webp',
         link: 'https://platzi.com/blog/recaps/',
         time: '2020',
         title: 'Platzi Recaps',
-        paragraph: '¿Te gustaría escuchar toda la información del curso en menos de lo que te tardas en escuchar una canción? ¿Quieres que te avisemos cuando este disponible el curso que',
+        paragraph: 'Would you like to hear all the course information in less time than it takes to listen to a song? Do you want us to notify you when the course you want is available?',
       },
     ],
   },
   studies: {
-    title: 'Everything I have learned',
+    title: 'All my certifications',
+    placeholder : 'Search by name',
     certificates: [
       {
         id: 'carrear1',
@@ -820,8 +834,9 @@ export const enLang  = {
   footer: {
     span: "What's Next?",
     title: "LET'S CREATE SOMETHING GREAT",
-    message: 'If you like my work and have some cool project to work on, just send me direct message or contact me through social sites listed below.',
+    message: 'If you like my work and have some cool project to work on, send me a mail or contact me through my social networks.',
     cta: "Let's get in touch",
+    madeBy: "© Made with 🤍 by Gaiden",
     social: [
       {
         name: 'Facebook',

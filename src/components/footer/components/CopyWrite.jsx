@@ -1,13 +1,12 @@
-import React from 'react';
-import DB from '../../../DB';
+import React, { useContext } from 'react';
+import { appContext } from '/src/context';
 
-export function CopyWrite () {
-  const { logo } = DB.header;
+export function CopyWrite() {
+  const { language: { footer: { madeBy } } } = useContext(appContext);
 
   return (
     <div className='copy-write'>
-      <p className='copy-write__message'>&copy; Made with &#x1F90D; by</p>
-      <img className='copy-write__img' src={logo.img} alt={logo.alt} />
+      <p className='copy-write__message'>{madeBy}</p>
     </div>
   );
 };

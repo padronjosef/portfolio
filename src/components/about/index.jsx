@@ -1,24 +1,25 @@
-import React, { useState } from 'react';
+import React, { useContext, useState } from 'react';
+import { appContext } from '/src/context';
 import { Animation } from '../helpers';
 import { Experience, Companies } from './components';
-import DB from '../../DB';
 import './style.scss';
 
-export function About () {
-  const {summary, jobs} = DB.about
+export function About() {
+  const { language: { about, header } } = useContext(appContext);
+  const { summary, jobs } = about
   const { title, name, description, footer, subTitle, storyLink, readHere } = summary;
 
   const [experience, setExperience] = useState(jobs[0]);
 
   return (
-    <Animation id='About' className='about section'>
+    <Animation id={header.sections[2]} className='about section'>
       <h2>{title}</h2>
       <div className='about__resume'>
         <p>{name}</p>
         <p>
           {description}
           <a target='_blank' rel='noreferrer' href={storyLink}>
-            {readHere}
+            {" " + readHere}
           </a>
         </p>
         <p>{footer}</p>

@@ -1,21 +1,23 @@
-import React, { useState } from 'react'
-import DB from '../../DB'
-import { Animation, BtnShow } from '../helpers'
+import React, { useContext, useState, useMemo, useEffect } from 'react'
+import { appContext } from '/src/context';
+
+import { Animation, BtnShow, NotFound } from '../helpers'
 import { Certificates } from './components/Certificates'
+import { debounce } from 'lodash'
 import './style.scss'
 
-export function Studies () {
-  const { studies } = DB
-  const { certificates, title, inputPlaceholder } = studies
+export function Studies() {
+  const { isDesktop, language: { studies, header } } = useContext(appContext);
+  const { certificates, title, placeholder } = studies
 
-  const inititalToShow = window.innerWidth >= 768 ? 14 : 9
-
+  const inititalToShow = isDesktop ? 14 : 9
   const inititalState = studies.certificates.slice(0, inititalToShow)
 
   const [certificate, setCertificate] = useState(inititalState)
   const [input, setInput] = useState('')
+  const trimedInput = input?.trim()
 
-  const validInput = input.trim()
+  useEffect(() => { setCertificate(inititalState) }, [isDesktop])
 
   const total = certificate.length
   const minimum = inititalState.length
@@ -27,27 +29,25 @@ export function Studies () {
       setCertificate(inititalState)
   )
 
-  const handleInput = (event) => {
-    event.preventDefault()
-    setInput(event.target.value)
-  }
+  const filteredCertificated = studies.certificates.filter(({ name }) => {
+    const normalizedName = name.trim()?.toLocaleLowerCase()
+    return normalizedName.includes(trimedInput.toLocaleLowerCase())
+  })
 
-  const certificateToShow = validInput.length > 1
-    ? studies.certificates.filter(({name}) => {
-        const normalizedName = name.trim().toLocaleLowerCase()
-        return normalizedName.includes(validInput.toLocaleLowerCase())
-      })
-    : certificate
+  const certificateToShow = trimedInput.length ? filteredCertificated : certificate
+
+  const eventHandler = (event) => setInput(event.target.value)
+  const useCallBackDebounced = useMemo(() => debounce(eventHandler, 300), []);
 
   return (
-    <Animation id='Studies' className='section studies'>
+    <Animation id={header.sections[6]} className='section studies'>
       <div>
         <h2>{title}</h2>
-        <input type='search' placeholder={inputPlaceholder} value={input} onChange={handleInput} />
+        <input type='search' placeholder={placeholder} onChange={useCallBackDebounced} />
       </div>
       <Certificates certificate={certificateToShow} />
       {
-        validInput.length < 1 && 
+        !trimedInput.length &&
         <BtnShow
           minimun={minimum}
           total={total}
@@ -55,6 +55,7 @@ export function Studies () {
           onClick={handleClick}
         />
       }
+      {!certificateToShow.length && <NotFound />}
     </Animation>
   )
 }

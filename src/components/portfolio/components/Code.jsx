@@ -1,14 +1,15 @@
-import React from 'react';
-import DB from '../../../DB';
-import { Animation } from '../../helpers/Animation';
+import React, { useContext } from 'react';
+import { appContext } from '/src/context';
+import { Animation } from '../../helpers';
 
-function Code () {
-  const { projects } = DB.portfolio;
+function Code() {
+  const { language: { portfolio } } = useContext(appContext);
+  const { projects } = portfolio
   const ExternalLinkIcon = 'https://raw.githubusercontent.com/padronjosef/Portfolio-Assets/main/icon-external-link.svg';
 
   return (
     <Animation className='projects__code'>
-      {projects.slice(0, 5).map(({ name, demo, description, stack, img, github }) => (
+      {projects.slice(0, 5)?.map(({ name, demo, description, stack, img, github }) => (
         <div className='project' key={name}>
           <div className='project__details'>
             <div className='project__header'>

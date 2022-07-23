@@ -24,6 +24,11 @@
     align-items: center;
   }
 
+  &__icons {
+    display: flex;
+    gap: 1rem;
+  }
+
   &__resume {
     font-size: 16px;
     padding: 0.25rem 1.5rem;
@@ -68,3 +73,29 @@
   }
 }
 
+.langBtn {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  cursor: pointer;
+  position: relative;
+
+  > * {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+    border-radius: 50%;
+    top: 0;
+    left: 0;
+    position: absolute;
+  }
+  &__filter {
+    background-color: var(--color-primary);
+    opacity: .4;
+    z-index: 100;
+  }
+  &__icon {
+    filter: grayscale(1);
+  }
+}

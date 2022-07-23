@@ -1,48 +1,58 @@
-export const esLang  = {
+export const esLang = {
   email: 'josepadron.go@gmail.com',
+  ViewMore: 'Ver todos',
   header: {
-    sections: ['', 'Main', 'About', 'Stack', 'Portfolio', 'Blog', 'Studies', 'Footer'],
+    sections: ['', 'Main', 'Acerca', 'Stack', 'Portafolio', 'Blog', 'Estudios', 'Contacto'],
     logo: {
       img: 'https://raw.githubusercontent.com/padronjosef/Portfolio-Assets/main/logo-gaiden.png',
       alt: 'logo Gaiden',
     },
     moon: {
       src: 'https://raw.githubusercontent.com/padronjosef/Portfolio-Assets/main/moon.webp',
-      alt: 'moon icon',
+      alt: 'icono de luna',
     },
     sun: {
       src: 'https://raw.githubusercontent.com/padronjosef/Portfolio-Assets/main/sun.webp',
-      alt: 'sun icon',
+      alt: 'icono de sol',
     },
     resume: {
       url: 'https://github.com/padronjosef/Portfolio-Assets/raw/main/HV%20Jose%20Padron.pdf',
       text: 'Resume',
     },
+    english: {
+      url: "https://raw.githubusercontent.com/padronjosef/Portfolio-Assets/main/english.png",
+      text: "Ingles"
+    },
+    spanish: {
+      url: "https://raw.githubusercontent.com/padronjosef/Portfolio-Assets/main/spanish.png",
+      text: "Español"
+    },
+    changeLanguage: 'Cambiar idioma'
   },
   main: {
-    span: 'hello, my name is',
+    span: 'Hola, mi nombre es',
     name: 'Jose Padron',
     quote: 'Fake it until you make it',
-    message: 'Frontend Developer based in Bogota. CO. I Enjoy bulding web aplications, My goal is being a tech lead in web development.',
+    message: 'Frontend & React Native Developer. Disfruto creando aplicaciones web. Mi objetivo es ser líder tecnológico (TL) en desarrollo web.',
   },
   about: {
     summary: {
-      title: 'A short summary about me',
-      name: "Hello there! I'm Jose, a Frontend Developer based in Bogota. CO.",
-      description: 'I Enjoy bulding web aplications, My goal is being a tech lead in web development. Shortly after I finished my electronic engineering career, I started my journey in the tech industry having some failures and much more accomplishments, ',
-      footer: "But always working hard to constantly better myself and write great code. I'm a space and videogame fanatic, a retired pianist and a PC hardware lover.",
-      subTitle: "This is where I've worked",
+      title: 'Un pequeño resumen sobre mi',
+      name: "¡Hola! Soy Jose, Frontend & React Native Developer.",
+      description: 'Disfruto construyendo aplicaciones web, mi objetivo es ser líder tecnológico en desarrollo web. Poco después de terminar mi carrera de ingeniería electrónica, comencé mi viaje en la industria de la tecnología con algunos fracasos pero con muchos más logros.',
+      footer: "Pero siempre trabajando duro para mejorar constantemente y escribir un mejor código. Soy un fanático del espacio y los videojuegos, un pianista retirado y un amante del hardware de PC.",
+      subTitle: "Aquí es donde he trabajado",
       storyLink: 'https://platzi.com/blog/mi-camino-a-platzi/',
-      readHere: 'you can read my story here.',
+      readHere: 'Puedes leer mi historia aquí.',
     },
     jobs: [
       {
         name: 'Bewe Software',
-        time: 'Jun 2021 - Present',
+        time: 'Jun 2021 - Actualidad',
         positions: [
           {
             title: 'Frontend Developer',
-            description: 'Currently working on the SaaS project, running on React.js and Backbone, Zustand, Node.js and Mongo DB, styled components, less and tachyons.',
+            description: 'Actualmente trabajando en la aplicacion mobil hecha con React Native y en el proyecto del SaaS, corriendo con JavaScript (ECMAScript 6+) y React.js, Backbone.js, Zustand, Node.js y Mongo DB, Styled Components, Less y Tachyons.',
           }
         ],
       },
@@ -52,31 +62,31 @@ export const esLang  = {
         positions: [
           {
             title: 'Developer Advocate',
-            description: 'Leading developer communities, UX Interviewing, UI Designing and creating graphic assets',
+            description: 'Lideración de comunidad de desarrolladores, pruebas de experiencia de usuario (UX), diseño de interfaces (UI) y creación de activos gráficos.',
           },
           {
             title: 'Community Relations',
-            description: 'Student Coaching, Creating learning paths, Customer Experience and Training peers.'
+            description: 'Coaching, customer experience e impartir capacitaciones al equipo de trabajo.'
           }
         ],
       },
       {
         name: 'Sistema C3',
-        time: 'Jan 2019 - Oct 2019',
+        time: 'Ene 2019 - Oct 2019',
         positions: [
           {
             title: 'Fullstack Web Developer',
-            description: 'Development Web application and SPAs using JavaScript, CSS and React.js, Deploy of developments in GitHub and GIT Pages and designing web interfaces using adobe XD.',
+            description: 'Desarrollo de aplicaciones web y SPAs usando JavaScript (ECMAScript 6+), React.js, CSS, haciendo deployments en GitHub, Cloundflare, Netlify y diseñando interfaces web usando Adobe XD.'
           }
         ],
       },
       {
         name: 'Gden Technology',
-        time: 'Oct 2018 - Dec 2018',
+        time: 'Oct 2018 - Dic 2018',
         positions: [
           {
             title: 'Co-founder & CEO',
-            description: 'My first steps as a designer, I created graphic assets and Develop landing pages.',
+            description: 'Mis primeros pasos como diseñador. Creé assets gráficos con adobe XD y Figma.',
           }
         ],
       },
@@ -86,118 +96,117 @@ export const esLang  = {
         positions: [
           {
             title: 'Computer Asistant',
-            description: 'My firsts steps as a frontend developer. I created landing pages using javascript vanilla, html and css.',
+            description: 'Mis primeros pasos como desarrollador frontend. Creé landing pages usando javascript vanilla, html y css.',
           }
         ],
       },
     ]
   },
   stack: {
-    title: "All the technologies I've use",
+    title: "Algunas de las tecnologías que he usado",
     icons: [
       {
         name: 'React',
         img: 'https://raw.githubusercontent.com/padronjosef/Icon-Portfolio-react/30de37cb9c4dabe0bee035a0a49fd7f34a7e7302/icon-react.svg',
-        p: 'React is an open-source, front end, JavaScript library for building user interfaces or UI components. It is maintained by Facebook and a community of individual developers and companies. React can be used as a base in the development of single-page or mobile applications.',
+        p: 'React es una biblioteca de JavaScript de código abierto para crear interfaces de usuario o componentes de interfaz de usuario. Es mantenido por Facebook y una comunidad de desarrolladores individuales y empresas. React se puede utilizar como base en el desarrollo de aplicaciones móviles o de una sola página.',
         link: 'https://reactjs.org/',
       },
       {
         name: 'JavaScript',
         img: 'https://raw.githubusercontent.com/padronjosef/Icon-Portfolio-react/30de37cb9c4dabe0bee035a0a49fd7f34a7e7302/icon-js.svg',
-        p: 'JavaScript, often abbreviated as JS, is a programming language that conforms to the ECMAScript specification. JavaScript is high-level, often just-in-time compiled, and multi-paradigm. It has curly-bracket syntax, dynamic typing, prototype-based object-orientation, and first-class functions.',
+        p: 'JavaScript, a menudo abreviado como JS, es un lenguaje de programación que se ajusta a la especificación ECMAScript. JavaScript es de alto nivel, compilado en tiempo real y multiparadigma. Tiene sintaxis de llaves, escritura dinámica, orientación a objetos basada en prototipos y funciones de primera clase.',
         link: 'https://developer.mozilla.org/en-US/docs/Web/JavaScript',
       },
       {
         name: 'HTML',
         img: 'https://raw.githubusercontent.com/padronjosef/Icon-Portfolio-react/30de37cb9c4dabe0bee035a0a49fd7f34a7e7302/icon-html.svg',
-        p: 'Hypertext Markup Language is the standard markup language for documents designed to be displayed in a web browser. It can be assisted by technologies such as Cascading Style Sheets and scripting languages such as JavaScript. ',
+        p: 'Hypertext Markup Language (HTML): lenguaje de marcado de hipertexto es el lenguaje  estándar para documentos diseñados para mostrarse en un navegador web. Puede ser asistido por tecnologías como CSS (hojas de estilo en cascada) y lenguajes de secuencias de comandos como JavaScript.',
         link: 'https://developer.mozilla.org/en-US/docs/Web/HTML',
       },
       {
         name: 'CSS',
         img: 'https://raw.githubusercontent.com/padronjosef/Icon-Portfolio-react/30de37cb9c4dabe0bee035a0a49fd7f34a7e7302/icon-css.svg',
-        p: 'Cascading Style Sheets is a style sheet language used for describing the presentation of a document written in a markup language such as HTML. CSS is a cornerstone technology of the World Wide Web, alongside HTML and JavaScript.',
+        p: 'Cascading Style Sheets (CSS): hojas de estilo en cascada es un lenguaje utilizado para describir la presentación de un documento escrito en un lenguaje de marcado como HTML. CSS es una tecnología fundamental de la World Wide Web, junto con HTML y JavaScript.',
         link: 'https://developer.mozilla.org/en-US/docs/Web/CSS',
       },
       {
         name: 'Node.JS',
         img: 'https://raw.githubusercontent.com/padronjosef/Icon-Portfolio-react/30de37cb9c4dabe0bee035a0a49fd7f34a7e7302/icon-node.svg',
-        p: "Node.js is an open-source, cross-platform, back-end JavaScript runtime environment that executes JavaScript code outside a web browser. Node.js lets developers use JavaScript to write command line tools and for server-side scripting—running scripts server-side to produce dynamic web page content before the page is sent to the user's web browser.",
+        p: "Node.js es un entorno de ejecución en JavaScript para el lado del back-end, multiplataforma y de código abierto que ejecuta código JavaScript fuera de un navegador web. Node.js permite a los desarrolladores usar JavaScript para escribir herramientas de línea de comandos y para secuencias de comandos del lado del servidor para producir contenido de páginas web dinámicas antes de que la página se envíe al navegador web del usuario.",
         link: 'https://nodejs.org/',
       },
       {
         name: 'Express.js',
         img: 'https://raw.githubusercontent.com/padronjosef/Icon-Portfolio-react/30de37cb9c4dabe0bee035a0a49fd7f34a7e7302/icon-expressjs.svg',
-        p: 'Express.js, or simply Express, is a back end web application framework for Node.js, released as free and open-source software under the MIT License. It is designed for building web applications and APIs. It has been called the de facto standard server framework for Node.js.',
+        p: 'Express.js, o simplemente Express, es un marco de aplicación web back-end para Node.js, lanzado como software gratuito y de código abierto bajo la licencia MIT. Está diseñado para crear aplicaciones web y APIs. Se le ha llamado el marco de servidor estándar de facto para Node.js.',
         link: 'https://expressjs.com/',
       },
       {
         name: 'WebPack',
         img: 'https://raw.githubusercontent.com/padronjosef/Icon-Portfolio-react/30de37cb9c4dabe0bee035a0a49fd7f34a7e7302/icon-webpack.svg',
-        p: 'webpack is an open-source JavaScript module bundler. It is made primarily for JavaScript, but it can transform front-end assets such as HTML, CSS, and images if the corresponding loaders are included. webpack takes modules with dependencies and generates static assets representing those modules.',
+        p: 'Webpack es un paquete de módulos JavaScript de código abierto. Está hecho principalmente para JavaScript, pero puede transformar recursos del Frontend como HTML, CSS e incluso imágenes si se incluyen los cargadores correspondientes. webpack toma módulos con dependencias y genera archivos estáticos que representan esos módulos.',
         link: 'https://webpack.js.org/',
       },
       {
         name: 'Redux',
         img: 'https://raw.githubusercontent.com/padronjosef/Icon-Portfolio-react/30de37cb9c4dabe0bee035a0a49fd7f34a7e7302/icon-redux.svg',
-        p: "Redux is an open-source JavaScript library for managing application state. It is most commonly used with libraries such as React or Angular for building user interfaces. Similar to Facebook's Flux architecture, it was created by Dan Abramov and Andrew Clark.",
+        p: "Redux es una biblioteca JavaScript de código abierto para administrar el estado de la aplicación. Se usa más comúnmente con tecnologias como React o Angular para construir interfaces de usuario. Similar a la arquitectura Flux de Facebook, fue creada por Dan Abramov y Andrew Clark.",
         link: 'https://redux.js.org/',
       },
       {
         name: 'GitHub',
         img: 'https://raw.githubusercontent.com/padronjosef/Icon-Portfolio-react/30de37cb9c4dabe0bee035a0a49fd7f34a7e7302/icon-github.svg',
-        p: 'Git is a distributed version-control system for tracking changes in any set of files, originally designed for coordinating work among programmers cooperating on source code during software development. Its goals include speed, data integrity, and support for distributed, non-linear workflows',
+        p: 'Git es un sistema de control de versiones distribuido para rastrear cambios en cualquier conjunto de archivos, originalmente diseñado para coordinar el trabajo entre programadores que cooperan en el código fuente durante el desarrollo de software. Sus objetivos incluyen la velocidad, la integridad de los datos y la compatibilidad con flujos de trabajo no lineales y distribuidos.',
         link: 'https://github.com/',
       },
       {
         name: 'Sass',
         img: 'https://raw.githubusercontent.com/padronjosef/Icon-Portfolio-react/30de37cb9c4dabe0bee035a0a49fd7f34a7e7302/icon-sass.svg',
-        p: "Sass is a preprocessor scripting language that is interpreted or compiled into Cascading Style Sheets. SassScript is the scripting language itself. Sass consists of two syntaxes. The original syntax, called 'the indented syntax', uses a syntax similar to Haml.",
+        p: "Sass es un lenguaje de secuencias de comandos de preprocesador que se interpreta o compila en hojas de estilo en cascada. SassScript es el propio lenguaje de programación. Sass consta de dos sintaxis. La sintaxis original, llamada 'la sintaxis sangrada', usa una sintaxis similar a Haml.",
         link: 'https://sass-lang.com/',
       },
       {
         name: 'Bootstrap',
         img: 'https://raw.githubusercontent.com/padronjosef/Icon-Portfolio-react/30de37cb9c4dabe0bee035a0a49fd7f34a7e7302/icon-bootstrap.svg',
-        p: 'Bootstrap is a free and open-source CSS framework directed at responsive, mobile-first front-end web development. It contains CSS- and JavaScript-based design templates for typography, forms, buttons, navigation, and other interface components.',
+        p: 'Bootstrap es un marco CSS gratuito y de código abierto dirigido al desarrollo web front-end, response y movil firest. Contiene plantillas de diseño basadas en CSS y JavaScript para tipografía, formularios, botones, navegación y otros componentes de la interfaz.',
         link: 'https://getbootstrap.com/',
       },
       {
         name: 'Jest',
         img: 'https://raw.githubusercontent.com/padronjosef/Icon-Portfolio-react/30de37cb9c4dabe0bee035a0a49fd7f34a7e7302/icon-jest.svg',
-        p: 'Jest is a JavaScript testing framework maintained by Facebook, Inc. designed and built by Christoph Nakazawa with a focus on simplicity and support for large web applications. It works with projects using Babel, TypeScript, Node.js, React, Angular, Vue.js and Svelte.',
+        p: 'Jest es un marco de prueba de JavaScript mantenido por Facebook, Inc. diseñado y construido por Christoph Nakazawa con un enfoque en la simplicidad y el soporte para grandes aplicaciones web. Funciona con proyectos que utilizan Babel, TypeScript, Node.js, React, Angular, Vue.js y Svelte.',
         link: 'https://jestjs.io/',
       },
       {
         name: 'Firebase',
         img: 'https://raw.githubusercontent.com/padronjosef/Icon-Portfolio-react/30de37cb9c4dabe0bee035a0a49fd7f34a7e7302/icon-firebase.svg',
-        p: 'Firebase is a platform developed by Google for creating mobile and web applications. It was originally an independent company founded in 2011. In 2014, Google acquired the platform and it is now their flagship offering for app development.',
+        p: 'Firebase es una plataforma desarrollada por Google para crear aplicaciones móviles y web. Originalmente era una empresa independiente fundada en 2011. En 2014, Google adquirió la plataforma y ahora es su oferta principal para el desarrollo de aplicaciones.',
         link: 'https://firebase.google.com/',
       },
       {
         name: 'Adobe XD',
         img: 'https://raw.githubusercontent.com/padronjosef/Icon-Portfolio-react/30de37cb9c4dabe0bee035a0a49fd7f34a7e7302/icon-adobexd.svg',
-        p: 'Adobe XD is a vector-based user experience design tool for web apps and mobile apps, developed and published by Adobe Inc. It is available for macOS and Windows, although there are versions for iOS and Android to help preview the result of work directly on mobile devices.',
+        p: 'Adobe XD es una herramienta de diseño de experiencia de usuario basada en vectores para aplicaciones web y aplicaciones móviles, desarrollada y publicada por Adobe Inc. Está disponible para macOS y Windows, aunque hay versiones para iOS y Android para ayudar a obtener una vista previa del resultado del trabajo directamente en dispositivos móviles.',
         link: 'https://www.adobe.com/products/xd.html',
       },
       {
         name: 'Next.js',
         img: 'https://raw.githubusercontent.com/padronjosef/Icon-Portfolio-react/30de37cb9c4dabe0bee035a0a49fd7f34a7e7302/icon-nextjs.svg',
-        p: 'Next.js is an open-source React front-end development web framework that enables functionality such as server-side rendering and generating static websites for React based web applications.',
+        p: 'Next.js es un marco web de desarrollo front-end de React de código abierto que habilita funcionalidades como la representación del lado del servidor y la generación de sitios web estáticos para aplicaciones web basadas en React.',
         link: 'https://nextjs.org/',
       },
     ],
   },
   portfolio: {
-    title: "Some Things I've Built",
+    title: "Algunos de los proyectos que he construido",
     sections: ['Code', 'UI/UX', 'Designs'],
     behance: 'https://www.behance.net/gallery/110691601/Platzi-OpenGrafts',
-    ViewMore: 'View them all',
     projects: [
       {
         name: 'React portfolio',
         github: 'https://github.com/padronjosef/Portfolio-React',
         demo: 'https://padronjose.com',
-        description: "Made from scratch with React.js, Sass, Webpack, AOS and GH-Pages, it is a project on continuous development because I'm always implementing all the new technologies and techniques that I'm learning on it.",
+        description: "Hecho desde cero con React.js, Sass, Webpack, AOS, Cloudflare y Netlify. Es un proyecto en continuo desarrollo ya que implemento todos los nuevos conocimientos, tecnologías y tecnicas adquiridas.",
         stack: 'React, Sass, webpack',
         img: 'https://raw.githubusercontent.com/padronjosef/Portfolio-Assets/main/code/portfolio-react.webp',
       },
@@ -205,7 +214,7 @@ export const esLang  = {
         name: 'Sneak Creative',
         github: 'https://github.com/padronjosef/Sneak-Creative',
         demo: 'https://padronjosef.github.io/Sneak-Creative/',
-        description: 'Technical test where I was challenged to develop an interface using a pregiven design and consuming the api of unsplash without using any kind of library or framework.',
+        description: 'Prueba técnica donde me desafiaron a desarrollar una interfaz usando un diseño preestablecido y consumiendo la api de Unsplash sin usar ningún tipo de librería o framework.',
         stack: 'Unsplash API, ES6+',
         img: 'https://raw.githubusercontent.com/padronjosef/Portfolio-Assets/main/code/Sneak%20Creative.webp',
       },
@@ -213,7 +222,7 @@ export const esLang  = {
         name: 'VideBlog Geek',
         github: 'https://github.com/padronjosef/Firebase-geek-blog',
         demo: 'https://github.com/padronjosef/Firebase-geek-blog',
-        description: 'SPA using JavaScript and FireBase to create a tech forum that has all the features of a CRUD app.',
+        description: 'SPA usando JavaScript y FireBase para crear un foro tecnológico que tenga todas las características de una aplicación CRUD.',
         stack: 'React, FireBase, stylus',
         img: 'https://raw.githubusercontent.com/padronjosef/Portfolio-Assets/main/code/videoblog-geek-firebase.webp',
       },
@@ -221,7 +230,7 @@ export const esLang  = {
         name: 'CRUD Management',
         github: 'https://github.com/padronjosef/React-Badges',
         demo: 'https://github.com/padronjosef/React-Badges',
-        description: 'CRUD app where I used React.js and Json Fake API to simulate the landing page of a fictitious react event.',
+        description: 'Aplicación CRUD donde usé React.js y Json Fake API para simular la página de inicio de un evento de React ficticio.',
         stack: 'React, Fake Api, CRUD',
         img: 'https://raw.githubusercontent.com/padronjosef/Portfolio-Assets/main/code/react-badges.webp',
       },
@@ -229,7 +238,7 @@ export const esLang  = {
         name: 'Galaxy Space',
         github: 'https://github.com/padronjosef/Digital-Product',
         demo: 'https://padronjosef.github.io/Digital-Product/',
-        description: 'I am a space fanatic so I created this web page to simulate that we can already visit Mars commercially.',
+        description: 'Soy un gran fanático de todo lo relacionado al espacio así que creé esta página web para simular que la humanidad ya pudiera visitar Marte comercialmente.',
         stack: 'Javascript, Bootstrap',
         img: 'https://raw.githubusercontent.com/padronjosef/Portfolio-Assets/main/code/galaxy-space.webp',
       },
@@ -432,7 +441,7 @@ export const esLang  = {
     ],
   },
   blog: {
-    title: "Things I've Written To The Internet",
+    title: "Todos los artículos que he escrito",
     articles: [
       {
         img: 'https://raw.githubusercontent.com/padronjosef/Portfolio-Assets/main/blog/rubik.webp',
@@ -493,7 +502,8 @@ export const esLang  = {
     ],
   },
   studies: {
-    title: 'Everything I have learned',
+    title: 'Todas mis certificaciones',
+    placeholder: 'Buscar por nombre',
     certificates: [
       {
         id: 'carrear1',
@@ -818,10 +828,11 @@ export const esLang  = {
     ],
   },
   footer: {
-    span: "What's Next?",
-    title: "LET'S CREATE SOMETHING GREAT",
-    message: 'If you like my work and have some cool project to work on, just send me direct message or contact me through social sites listed below.',
-    cta: "Let's get in touch",
+    span: "¿Qué es lo próximo?",
+    title: "VAMOS A CREAR ALGO GRANDE",
+    message: 'Si te gusta mi trabajo y tienes algún proyecto interesante en el que trabajar, envíame unmail o contáctame a través de mis redes sociales.',
+    cta: "Pongámonos en contacto",
+    madeBy: "© Hecho con 🤍 por Gaiden",
     social: [
       {
         name: 'Facebook',
