@@ -9,7 +9,6 @@ export function ContextProvider({ children }) {
   const setDefaultLang = lang => localStorage.setItem('lang', lang);
 
   const [locale, setLocale] = useState(defaultLang || 'es');
-  console.log("🚀", { defaultTheme })
   const [isDesktop, setIsDesktop] = useState(window.innerWidth > 768);
   const [showHeader, setshowHeader] = useState(false);
 
