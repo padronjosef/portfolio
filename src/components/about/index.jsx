@@ -5,8 +5,7 @@ import { Experience, Companies } from './components';
 import './style.scss';
 
 export function About() {
-  const { language: { about, header } } = useContext(appContext);
-  const { summary, jobs } = about
+  const { language: { header, about: { summary, jobs } } } = useContext(appContext);
   const { title, name, description, footer, subTitle, storyLink, readHere } = summary;
 
   const [experience, setExperience] = useState(jobs[0]);
@@ -16,11 +15,8 @@ export function About() {
       <h2>{title}</h2>
       <div className='about__resume'>
         <p>{name}</p>
-        <p>
-          {description}
-          <a target='_blank' rel='noreferrer' href={storyLink}>
-            {" " + readHere}
-          </a>
+        <p>{description}
+          <a target='_blank' rel='noreferrer' href={storyLink}> {readHere}</a>
         </p>
         <p>{footer}</p>
       </div>

@@ -5,8 +5,7 @@ import { Article } from './components/Article';
 import './style.scss';
 
 export function Blog() {
-  const { isDesktop, language: { blog, header } } = useContext(appContext);
-  const { title, articles } = blog;
+  const { isDesktop, language: { header, blog: { title, articles } } } = useContext(appContext);
 
   const articlesToRender = isDesktop ? articles?.slice(0, 3) : articles?.slice(0, -1)
 
@@ -17,7 +16,7 @@ export function Blog() {
 
   useEffect(() => { setTotalToRender(articlesToRender) }, [isDesktop])
 
-  const hadlerClick = () => total === minimum ? setTotalToRender(articles) : setTotalToRender(articlesToRender)
+  const hadlerClick = () => setTotalToRender(total === minimum ? articles : articlesToRender)
 
   return (
     <Animation id={header.sections[5]} className='blog section'>

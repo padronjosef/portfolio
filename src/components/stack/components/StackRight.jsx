@@ -4,7 +4,7 @@ import { Animation } from '../../helpers';
 export function StackRight({ tech }) {
   const { name, img, p, link } = tech
 
-  const url = name.replaceAll('.', '').replaceAll(' ', '')?.toLowerCase()
+  const url = name.replaceAll(/\W/g, '')?.toLowerCase()
 
   return (
     <Animation className='stack-right'>

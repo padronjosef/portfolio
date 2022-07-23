@@ -1,8 +1,6 @@
 import React, { useContext } from 'react';
 import { appContext } from '/src/context';
-
 import Scrollspy from 'react-scrollspy';
-import DB from '../../../DB';
 
 export function Menu() {
   const { language: { header } } = useContext(appContext);

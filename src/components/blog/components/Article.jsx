@@ -1,7 +1,7 @@
 import React from 'react';
 import { Animation } from '../../helpers';
 
-export function Article ({ totalToRender }) {
+export function Article({ totalToRender }) {
   return (
     <Animation className='blog__wrapper'>
       {totalToRender.map(({ link, img, title, time, paragraph }) => (

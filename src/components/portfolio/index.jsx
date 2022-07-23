@@ -7,39 +7,35 @@ export function Portfolio() {
   const { language: { portfolio, header } } = useContext(appContext);
   const { title, sections } = portfolio;
 
-  const [renderSecction, setRenderSecction] = useState('Code');
+  const [renderSecction, setRenderSecction] = useState('code');
 
   const lazySections = {
-    'Code': lazy(() => import('./components/Code')),
-    'UI/UX': lazy(() => import('./components/Uiux')),
-    'Designs': lazy(() => import('./components/Design'))
+    'code': lazy(() => import('./components/Code')),
+    'ui': lazy(() => import('./components/Uiux')),
+    'assets': lazy(() => import('./components/Design'))
   }
 
   const ToRender = lazySections[renderSecction]
 
-  const handleSection = section => () => setRenderSecction(section)
+  const handleSection = newSection => () => setRenderSecction(newSection)
 
   return (
     <Animation id={header.sections[4]} className='portfolio section'>
       <h2>{title}</h2>
 
       <div className='switch'>
-        {sections.map((section) => (
-          <Fragment key={section}>
+        {sections.map(({ name, translate }) => (
+          <Fragment key={name}>
             <input
               className='switch__input'
               type='radio'
-              id={section}
+              id={name}
               name='switchPortfolio'
-              value={section}
-              defaultChecked={section === sections[0]}
+              value={name}
+              defaultChecked={name === sections[0].name}
             />
-            <label
-              className='switch__label'
-              onClick={handleSection(section)}
-              htmlFor={section}
-            >
-              {section}
+            <label className='switch__label' onClick={handleSection(name)} htmlFor={name} >
+              {translate}
             </label>
           </Fragment>
         ))}

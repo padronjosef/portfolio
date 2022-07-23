@@ -1,8 +1,8 @@
-import React from 'react';
-import DB from '../../../DB';
+import React, { useContext } from 'react';
+import { appContext } from '/src/context';
 
-export function SocialNetworks () {
-  const { social } = DB.footer;
+export function SocialNetworks() {
+  const { language: { footer: { social } } } = useContext(appContext);
 
   return (
     <ul className='social'>

@@ -1,21 +1,18 @@
-import React, { useContext, useState } from 'react';
+import React, { useContext } from 'react';
 import { appContext } from '/src/context';
-import { getTheme, toogleTheme } from '../helpers';
 import { Menu, LangBtn } from './components';
 import './style.scss';
 
 export function Header() {
-  const { language: { header }, showHeader, toogleHeader } = useContext(appContext);
+  const { language: { header }, showHeader, toogleHeader, rectTheme, toogleTheme } = useContext(appContext);
   const { logo, resume, moon, sun } = header;
 
-  const icon = getTheme() === 'dark' ? moon : sun;
+  const icon = rectTheme === 'dark' ? moon : sun;
+
+  const headerToogleStyle = showHeader ? "header--toogle" : ""
 
   return (
-    <header
-      id='header'
-      className={`header ${showHeader ? "header--toogle" : ""}`}
-      onClick={toogleHeader}
-    >
+    <header id='header' className={`header ${headerToogleStyle}`} onClick={toogleHeader} >
       <nav className='navbar'>
         <a href='#top' className='logo'>
           <img className='logo__img' src={logo.img} alt={logo.alt} />

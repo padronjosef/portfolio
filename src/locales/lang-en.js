@@ -47,7 +47,7 @@ export const enLang = {
       footer: "But always working hard to constantly better myself and write great code. I'm a space and videogame fanatic, a retired pianist and a PC hardware lover.",
       subTitle: "This is where I've worked",
       storyLink: 'https://platzi.com/blog/mi-camino-a-platzi/',
-      readHere: 'You can read my story here.',
+      readHere: ' You can read my story here.',
     },
     jobs: [
       {
@@ -203,7 +203,11 @@ export const enLang = {
   },
   portfolio: {
     title: "Some of the projects I've Built",
-    sections: ['Code', 'UI/UX', 'Designs'],
+    sections: [
+      { name: "code", translate: 'Code' },
+      { name: "ui", translate: 'UI Designing' },
+      { name: "assets", translate: 'Assets' }
+    ],
     behance: 'https://www.behance.net/gallery/110691601/Platzi-OpenGrafts',
     projects: [
       {
@@ -507,7 +511,7 @@ export const enLang = {
   },
   studies: {
     title: 'All my certifications',
-    placeholder : 'Search by name',
+    placeholder: 'Search by name',
     certificates: [
       {
         id: 'carrear1',

@@ -10,6 +10,7 @@ export function Experience({ setExperience }) {
     <div className='experience'>
       {jobs.map((item) => {
         const { name } = item
+        const defaultChecked = name === jobs[0].name
         return (
           <Fragment key={name}>
             <input
@@ -18,7 +19,7 @@ export function Experience({ setExperience }) {
               id={name}
               name='switchExperience'
               value={name}
-              defaultChecked={name === jobs[0].name}
+              defaultChecked={defaultChecked}
             />
             <label className='experience__label' onClick={handleClick(item)} htmlFor={name} >
               {name}
