@@ -5,14 +5,15 @@ export const appContext = createContext();
 
 export function ContextProvider({ children }) {
   const defaultLang = localStorage.getItem('lang');
-  const defaultTheme = localStorage.getItem('color-theme');
+  const defaultTheme = localStorage.getItem('color-theme') || 'dark';
   const setDefaultLang = lang => localStorage.setItem('lang', lang);
 
   const [locale, setLocale] = useState(defaultLang || 'es');
+  console.log("🚀", { defaultTheme })
   const [isDesktop, setIsDesktop] = useState(window.innerWidth > 768);
   const [showHeader, setshowHeader] = useState(false);
 
-  const [rectTheme, setReactTheme] = useState(defaultTheme || 'dark');
+  const [rectTheme, setReactTheme] = useState(defaultTheme);
 
   useEffect(() => {
     const updateWindowDimensions = () => { setIsDesktop(window.innerWidth > 768) };
@@ -29,7 +30,7 @@ export function ContextProvider({ children }) {
     const preferredTheme = window.matchMedia('(prefers-color-scheme: less-dark-theme)').matches && 'less-dark-theme'
 
     // Set the theme between the chosen one, preferred browser one or "dark" by default
-    windowTheme(defaultTheme || preferredTheme || 'dark')
+    windowTheme(defaultTheme || preferredTheme)
   }, []);
 
   function fadeInAnimation() {
