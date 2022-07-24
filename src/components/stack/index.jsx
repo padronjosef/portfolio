@@ -11,8 +11,8 @@ export function Stack() {
 
   return (
     <div id={header.sections[3]} className='stack section'>
-      <h2>{title}</h2>
       <Animation className='stack__wrapper'>
+        <h2>{title}</h2>
         <StackLeft setTech={setTech} />
         <StackRight tech={tech} />
       </Animation>

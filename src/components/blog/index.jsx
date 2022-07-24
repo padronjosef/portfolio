@@ -2,6 +2,8 @@ import React, { useState, useContext, useEffect } from 'react';
 import { appContext } from '/src/context';
 import { BtnShow } from '../helpers';
 import { Article } from './components/Article';
+import { Animation } from '../helpers';
+
 import './style.scss';
 
 export function Blog() {
@@ -20,16 +22,18 @@ export function Blog() {
 
   return (
     <div id={header.sections[5]} className='blog section'>
-      <h2>{title}</h2>
-      <Article totalToRender={totalToRender} />
-      {isDesktop && (
-        <BtnShow
-          minimun={3}
-          total={total}
-          value={articles.length}
-          onClick={hadlerClick}
-        />
-      )}
+      <Animation>
+        <h2>{title}</h2>
+        <Article totalToRender={totalToRender} />
+        {isDesktop && (
+          <BtnShow
+            minimun={3}
+            total={total}
+            value={articles.length}
+            onClick={hadlerClick}
+          />
+        )}
+      </Animation>
     </div>
   );
 };

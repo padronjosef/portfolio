@@ -7,7 +7,7 @@ export function Animation ({ id = 0, className = '', children, href='' }) {
     </a>
   )
   return (
-    <div id={id} className={className} data-aos='zoom-in' data-aos-duration='1500' data-aos-mirror='true'>
+    <div id={id} style={{width: "100%"}} className={className} data-aos='zoom-in' data-aos-duration='1500' data-aos-mirror='true'>
       {children}
     </div>
   )

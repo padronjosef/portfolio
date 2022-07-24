@@ -1,6 +1,6 @@
 import React, { useContext, useState, useMemo, useEffect } from 'react'
 import { appContext } from '/src/context';
-import { BtnShow, NotFound } from '../helpers'
+import { Animation, BtnShow, NotFound } from '../helpers'
 import { Certificates } from './components/Certificates'
 import { debounce } from 'lodash'
 import './style.scss'
@@ -40,21 +40,21 @@ export function Studies() {
 
   return (
     <div id={header.sections[6]} className='section studies'>
-      <div>
-        <h2>{title}</h2>
-        <input type='search' placeholder={placeholder} onChange={useCallBackDebounced} />
-      </div>
-      <Certificates certificate={certificateToShow} />
-      {
-        !trimedInput.length &&
-        <BtnShow
-          minimun={minimum}
-          total={total}
-          value={`${allTheCertificates}`}
-          onClick={handleClick}
-        />
-      }
-      {!certificateToShow.length && <NotFound />}
+      <Animation>
+        <h2 className='studies__title'>{title}</h2>
+        <input className='studies__search' type='search' placeholder={placeholder} onChange={useCallBackDebounced} />
+        <Certificates certificate={certificateToShow} />
+        {
+          !trimedInput.length &&
+          <BtnShow
+            minimun={minimum}
+            total={total}
+            value={`${allTheCertificates}`}
+            onClick={handleClick}
+          />
+        }
+        {!certificateToShow.length && <NotFound />}
+      </Animation>
     </div>
   )
 }

@@ -201,7 +201,7 @@ export const esLang = {
     title: "Algunos de los proyectos que he construido",
     sections: [
       { name: "code", translate: 'Código ' },
-      { name: "ui", translate: 'Diseños UI' },
+      { name: "ui", translate: 'UI' },
       { name: "assets", translate: 'Diseños' }
     ],
     behance: 'https://www.behance.net/gallery/110691601/Platzi-OpenGrafts',

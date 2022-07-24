@@ -1,6 +1,7 @@
 import React, { useContext, Fragment, useState, lazy, Suspense } from 'react';
 import { appContext } from '/src/context';
 import { Spinner } from '../helpers';
+import { Animation } from '../helpers';
 import './style.scss';
 
 export function Portfolio() {
@@ -21,29 +22,31 @@ export function Portfolio() {
 
   return (
     <div id={header.sections[4]} className='portfolio section'>
-      <h2>{title}</h2>
+      <Animation>
+        <h2>{title}</h2>
 
-      <div className='switch'>
-        {sections.map(({ name, translate }) => (
-          <Fragment key={name}>
-            <input
-              className='switch__input'
-              type='radio'
-              id={name}
-              name='switchPortfolio'
-              value={name}
-              defaultChecked={name === sections[0].name}
-            />
-            <label className='switch__label' onClick={handleSection(name)} htmlFor={name} >
-              {translate}
-            </label>
-          </Fragment>
-        ))}
-      </div>
+        <div className='switch'>
+          {sections.map(({ name, translate }) => (
+            <Fragment key={name}>
+              <input
+                className='switch__input'
+                type='radio'
+                id={name}
+                name='switchPortfolio'
+                value={name}
+                defaultChecked={name === sections[0].name}
+              />
+              <label className='switch__label' onClick={handleSection(name)} htmlFor={name} >
+                {translate}
+              </label>
+            </Fragment>
+          ))}
+        </div>
 
-      <Suspense fallback={<Spinner />} >
-        <ToRender />
-      </Suspense>
+        <Suspense fallback={<Spinner />} >
+          <ToRender />
+        </Suspense>
+      </Animation>
     </div>
   );
 };

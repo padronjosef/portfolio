@@ -3,18 +3,10 @@ import { appContext } from '/src/context';
 import './style.scss';
 
 export function NotFound() {
-  const { language: { ViewMore } } = useContext(appContext);
+  const { language: {  } } = useContext(appContext);
 
   return (
     <div className='notFound'>
-      <div className='four'>4
-        <div className="shine-3"></div>
-        <div className="shine-4"></div>
-      </div>
-      <div className='four' >4
-        <div className="shine-3"></div>
-        <div className="shine-4"></div>
-      </div>
       <div className="stars-container">
         <div className="stars">
           <div></div>
@@ -87,6 +79,7 @@ export function NotFound() {
         <div></div>
         <div></div>
       </div>
+      <p className='text'>404</p>
     </div>
   )
 }

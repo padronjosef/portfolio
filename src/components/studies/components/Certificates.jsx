@@ -1,16 +1,16 @@
 import React from 'react'
-import { Animation, Tooltip } from '../../helpers'
+import { Tooltip } from '../../helpers'
 
-export function Certificates ({ certificate }) {
+export function Certificates({ certificate }) {
   return (
-    <Animation className='courses'>
+    <div className='courses'>
       {certificate.map(({ link, img, name, id }) => (
-        <Tooltip  key={id} text={name}>
+        <Tooltip key={id} text={name}>
           <a className='certificate' target='__blank' href={link}>
             <img className='certificate__img' src={img} alt={name} />
           </a>
         </Tooltip>
       ))}
-    </Animation>
+    </div>
   )
 }

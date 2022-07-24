@@ -20,12 +20,9 @@ button {
 }
 
 // Not Found Styles
-
 .notFound {
   height: 300px;
   width: 100%;
-  // display: flex;
-  // align-items: center;
 }
 
 .planet-container {
@@ -152,121 +149,11 @@ button {
   }
 }
 
-.four {
-  &:nth-child(1) {
-    left: 75%; 
-  }
-  &:nth-child(2) {
-    left: 25%;
-  }
-
-  transform: translateX(-50%);
-
-  animation: planet-moving 3s ease infinite;
-  transition: all 0.2s ease;
-  width: 120px;
-  font-family: "Varela Round", sans-serif;
-  font-size: 16vw;
-  position: absolute;
-  z-index: 200;
-  color: var(--color-primary);
-  text-shadow: -1px -1px 0 #000,
-  1px -1px 0 #000,
-  -1px 1px 0 #000,
-  1px 1px 0 #000,
-  1px 0px 0px #4b4b4b,
-  0px 1px 0px #4b4b4b,
-  2px 1px 0px #4b4b4b,
-  1px 2px 0px #4b4b4b,
-  3px 2px 0px #4b4b4b,
-  2px 3px 0px #4b4b4b,
-  4px 3px 0px #292929,
-  3px 4px 0px #4b4b4b,
-  5px 4px 0px #4b4b4b,
-  3px 5px 0px #000,
-  6px 5px 0px #000,
-  -1px 2px 0 #000,
-  0 3px 0 #000,
-  1px 4px 0 #000,
-  2px 5px 0px #000,
-  2px -1px 0 #000,
-  3px 0 0 #000,
-  4px 1px 0 #000,
-  5px 2px 0px #000,
-  6px 3px 0 #000,
-  7px 4px 0 #000,
-  5px 5px 20px #babbba49;
-
-  .shine-3 {
-    position: absolute;
-    width: 10px;
-    height: 20px;
-    background: transparent;
-    border-radius: 50%;
-    top: 70px;
-    left: 45.5px;
-    transform: rotate(-73deg);
-
-    &::after {
-      content: "";
-      top: 9px;
-      left: 43.5px;
-      transform: rotate(206deg);
-      width: 12px;
-      height: 10px;
-    }
-
-    &::before {
-      content: "";
-      position: absolute;
-      height: 9px;
-      width: 11px;
-      background-color: var(--color-neutral);
-      border-radius: 200px;
-      top: 24px;
-      left: 60px;
-      transform: rotate(24deg);
-    }
-  }
-
-  .shine-4 {
-    position: absolute;
-    width: 20px;
-    height: 65px;
-    background: transparent;
-    border-radius: 50%;
-    top: 75px;
-    left: 45.5px;
-    transform: rotate(-73deg);
-
-    &::after {
-      content: "";
-      top: 9px;
-      left: 43.5px;
-      transform: rotate(206deg);
-      width: 12px;
-      height: 10px;
-    }
-
-    &::before {
-      content: "";
-      position: absolute;
-      height: 9px;
-      width: 26px;
-      background-color: var(--color-neutral);
-      border-radius: 200px;
-      top: 24px;
-      left: 60px;
-      transform: rotate(23deg);
-    }
-  }
-}
-
 .stars-container {
   position: absolute;
   width: 50%;
   height: 50%;
-  left: 50%;
+  // left: 50%;
   top: 50%;
   transform: translate(-50%);
 
@@ -703,6 +590,14 @@ button {
   animation-delay: 0.5s;
 }
 
+.text {
+  position: absolute;
+  width: 100%;
+  text-align: center;
+  font-size: 10vh;
+  animation: text-moving  2s ease infinite;
+}
+
 @keyframes meteor-drop {
   0% {
     opacity: 0;
@@ -852,6 +747,20 @@ button {
 
   100% {
     opacity: 0;
+  }
+}
+
+@keyframes text-moving {
+  0% {
+    bottom: -1%;
+  }
+
+  50% {
+    bottom: -2%;
+  }
+
+  100% {
+    bottom: -3%;
   }
 }
 

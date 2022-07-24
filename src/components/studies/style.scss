@@ -1,8 +1,20 @@
 @import '/src/assets/variables.scss';
 
 .studies {
-  & h2 {
-    margin-bottom: 1rem;
+  > div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    .studies__title {
+      margin-bottom: 1rem;
+      max-width: 350px;
+      width: 100%;
+    }
+    .studies__search {
+      max-width: 350px;
+      width: 100%;
+    }
   }
 }
 

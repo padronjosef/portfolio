@@ -2,6 +2,11 @@
 
 .about {
   background-color: transparent;
+  > div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
 }
 
 .about__resume {
@@ -54,7 +59,8 @@
 }
 
 .company {
-  width: 60%;
+  max-width: 60%;
+  width: 100%;
   &__name {
     font-size: 22px;
     color: var(--color-primary);
