@@ -1,7 +1,6 @@
 import React, { useContext, useState, useMemo, useEffect } from 'react'
 import { appContext } from '/src/context';
-
-import { Animation, BtnShow, NotFound } from '../helpers'
+import { BtnShow, NotFound } from '../helpers'
 import { Certificates } from './components/Certificates'
 import { debounce } from 'lodash'
 import './style.scss'
@@ -40,7 +39,7 @@ export function Studies() {
   const useCallBackDebounced = useMemo(() => debounce(eventHandler, 300), []);
 
   return (
-    <Animation id={header.sections[6]} className='section studies'>
+    <div id={header.sections[6]} className='section studies'>
       <div>
         <h2>{title}</h2>
         <input type='search' placeholder={placeholder} onChange={useCallBackDebounced} />
@@ -56,6 +55,6 @@ export function Studies() {
         />
       }
       {!certificateToShow.length && <NotFound />}
-    </Animation>
+    </div>
   )
 }

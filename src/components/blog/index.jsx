@@ -1,6 +1,6 @@
 import React, { useState, useContext, useEffect } from 'react';
 import { appContext } from '/src/context';
-import { Animation, BtnShow } from '../helpers';
+import { BtnShow } from '../helpers';
 import { Article } from './components/Article';
 import './style.scss';
 
@@ -19,7 +19,7 @@ export function Blog() {
   const hadlerClick = () => setTotalToRender(total === minimum ? articles : articlesToRender)
 
   return (
-    <Animation id={header.sections[5]} className='blog section'>
+    <div id={header.sections[5]} className='blog section'>
       <h2>{title}</h2>
       <Article totalToRender={totalToRender} />
       {isDesktop && (
@@ -30,6 +30,6 @@ export function Blog() {
           onClick={hadlerClick}
         />
       )}
-    </Animation>
+    </div>
   );
 };

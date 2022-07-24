@@ -52,7 +52,7 @@ export const esLang = {
         positions: [
           {
             title: 'Frontend Developer',
-            description: 'Actualmente trabajando en la aplicacion mobil hecha con React Native y en el proyecto del SaaS, corriendo con JavaScript (ECMAScript 6+) y React.js, Backbone.js, Zustand, Node.js y Mongo DB, Styled Components, Less y Tachyons.',
+            description: 'Actualmente trabajando en la aplicación móvil hecha con React Native y en el proyecto del SaaS, corriendo con JavaScript (ECMAScript 6+) y React.js, Backbone.js, Zustand, Node.js y Mongo DB, Styled Components, Less y Tachyons.',
           }
         ],
       },
@@ -62,7 +62,7 @@ export const esLang = {
         positions: [
           {
             title: 'Developer Advocate',
-            description: 'Lideración de comunidad de desarrolladores, pruebas de experiencia de usuario (UX), diseño de interfaces (UI) y creación de activos gráficos.',
+            description: 'Liderar de comunidad de desarrolladores, pruebas de experiencia de usuario (UX), diseño de interfaces (UI) y creación de activos gráficos.',
           },
           {
             title: 'Community Relations',
@@ -76,7 +76,7 @@ export const esLang = {
         positions: [
           {
             title: 'Fullstack Web Developer',
-            description: 'Desarrollo de aplicaciones web y SPAs usando JavaScript (ECMAScript 6+), React.js, CSS, haciendo deployments en GitHub, Cloundflare, Netlify y diseñando interfaces web usando Adobe XD.'
+            description: 'Desarrollo de aplicaciones web y SPAs usando JavaScript (ECMAScript 6+), React.js, CSS, haciendo deployments en GitHub, Cloudflare, Netlify y diseñando interfaces web usando Adobe XD.'
           }
         ],
       },
@@ -95,7 +95,7 @@ export const esLang = {
         time: 'Sep 2017 - Oct 2018',
         positions: [
           {
-            title: 'Computer Asistant',
+            title: 'Computer Assistant',
             description: 'Mis primeros pasos como desarrollador frontend. Creé landing pages usando javascript vanilla, html y css.',
           }
         ],
@@ -114,7 +114,7 @@ export const esLang = {
       {
         name: 'JavaScript',
         img: 'https://raw.githubusercontent.com/padronjosef/Icon-Portfolio-react/30de37cb9c4dabe0bee035a0a49fd7f34a7e7302/icon-js.svg',
-        p: 'JavaScript, a menudo abreviado como JS, es un lenguaje de programación que se ajusta a la especificación ECMAScript. JavaScript es de alto nivel, compilado en tiempo real y multiparadigma. Tiene sintaxis de llaves, escritura dinámica, orientación a objetos basada en prototipos y funciones de primera clase.',
+        p: 'JavaScript, a menudo abreviado como JS, es un lenguaje de programación que se ajusta a la especificación ECMAScript. JavaScript es de alto nivel, compilado en tiempo real y multi paradigma. Tiene sintaxis de llaves, escritura dinámica, orientación a objetos basada en prototipos y funciones de primera clase.',
         link: 'https://developer.mozilla.org/en-US/docs/Web/JavaScript',
       },
       {
@@ -150,7 +150,7 @@ export const esLang = {
       {
         name: 'Redux',
         img: 'https://raw.githubusercontent.com/padronjosef/Icon-Portfolio-react/30de37cb9c4dabe0bee035a0a49fd7f34a7e7302/icon-redux.svg',
-        p: "Redux es una biblioteca JavaScript de código abierto para administrar el estado de la aplicación. Se usa más comúnmente con tecnologias como React o Angular para construir interfaces de usuario. Similar a la arquitectura Flux de Facebook, fue creada por Dan Abramov y Andrew Clark.",
+        p: "Redux es una biblioteca JavaScript de código abierto para administrar el estado de la aplicación. Se usa más comúnmente con tecnologías como React o Angular para construir interfaces de usuario. Similar a la arquitectura Flux de Facebook, fue creada por Dan Abramov y Andrew Clark.",
         link: 'https://redux.js.org/',
       },
       {
@@ -162,13 +162,13 @@ export const esLang = {
       {
         name: 'Sass',
         img: 'https://raw.githubusercontent.com/padronjosef/Icon-Portfolio-react/30de37cb9c4dabe0bee035a0a49fd7f34a7e7302/icon-sass.svg',
-        p: "Sass es un lenguaje de secuencias de comandos de preprocesador que se interpreta o compila en hojas de estilo en cascada. SassScript es el propio lenguaje de programación. Sass consta de dos sintaxis. La sintaxis original, llamada 'la sintaxis sangrada', usa una sintaxis similar a Haml.",
+        p: "Sass es un lenguaje de secuencias de comandos de pre procesador que se interpreta o compila en hojas de estilo en cascada. SassScript es el propio lenguaje de programación. Sass consta de dos sintaxis. La sintaxis original, llamada 'la sintaxis sangrada', usa una sintaxis similar a Haml.",
         link: 'https://sass-lang.com/',
       },
       {
         name: 'Bootstrap',
         img: 'https://raw.githubusercontent.com/padronjosef/Icon-Portfolio-react/30de37cb9c4dabe0bee035a0a49fd7f34a7e7302/icon-bootstrap.svg',
-        p: 'Bootstrap es un marco CSS gratuito y de código abierto dirigido al desarrollo web front-end, response y movil firest. Contiene plantillas de diseño basadas en CSS y JavaScript para tipografía, formularios, botones, navegación y otros componentes de la interfaz.',
+        p: 'Bootstrap es un marco CSS gratuito y de código abierto dirigido al desarrollo web front-end, response y móvil first. Contiene plantillas de diseño basadas en CSS y JavaScript para tipografía, formularios, botones, navegación y otros componentes de la interfaz.',
         link: 'https://getbootstrap.com/',
       },
       {
@@ -200,7 +200,7 @@ export const esLang = {
   portfolio: {
     title: "Algunos de los proyectos que he construido",
     sections: [
-      { name: "code", translate: 'Codigo' },
+      { name: "code", translate: 'Código ' },
       { name: "ui", translate: 'Diseños UI' },
       { name: "assets", translate: 'Diseños' }
     ],
@@ -210,7 +210,7 @@ export const esLang = {
         name: 'React portfolio',
         github: 'https://github.com/padronjosef/Portfolio-React',
         demo: 'https://padronjose.com',
-        description: "Hecho desde cero con React.js, Sass, Webpack, AOS, Cloudflare y Netlify. Es un proyecto en continuo desarrollo ya que implemento todos los nuevos conocimientos, tecnologías y tecnicas adquiridas.",
+        description: "Hecho desde cero con React.js, Sass, Webpack, AOS, Cloudflare y Netlify. Es un proyecto en continuo desarrollo ya que implemento todos los nuevos conocimientos, tecnologías y técnicas adquiridas.",
         stack: 'React, Sass, webpack',
         img: 'https://raw.githubusercontent.com/padronjosef/Portfolio-Assets/main/code/portfolio-react.webp',
       },
@@ -339,7 +339,7 @@ export const esLang = {
         link: '',
       },
       {
-        name: 'OG lenguaje de programacion',
+        name: 'OG lenguaje de programación',
         img: 'https://raw.githubusercontent.com/padronjosef/Portfolio-Assets/main/designs/OG%20lenguaje%20de%20programacion.webp',
         png: '',
         link: '',
@@ -357,7 +357,7 @@ export const esLang = {
         link: '',
       },
       {
-        name: 'OG PlatziMathChallenge',
+        name: 'OG Platzi MathChallenge',
         img: 'https://raw.githubusercontent.com/padronjosef/Portfolio-Assets/main/designs/OG%20PlatziMathChallenge.webp',
         png: '',
         link: '',
@@ -431,7 +431,7 @@ export const esLang = {
         link: 'https://www.behance.net/gallery/113887767/Sebastian-Aldana-Portfolio',
       },
       {
-        name: 'Preview PF Jhonny Ordones',
+        name: 'Preview PF Johnny Ordones',
         img: 'https://raw.githubusercontent.com/padronjosef/Portfolio-Assets/main/UI/Preview%20PF%20%20Jhonny%20Ordones.webp',
         png: '',
         link: 'https://www.behance.net/gallery/110617523/Jhonny-Ordonez-Portfolio',
@@ -473,7 +473,7 @@ export const esLang = {
         link: 'https://platzi.com/blog/mi-camino-a-platzi/',
         time: '2020',
         title: 'Mi Camino A Platzi',
-        paragraph: 'Recientemente cumpli mi primer año en Platzi y quiero compartir con ustedes cómo ha sido mi historia estos últimos 3 años en Colombia y cómo me reinventé para poder',
+        paragraph: 'Recientemente cumplí mi primer año en Platzi y quiero compartir con ustedes cómo ha sido mi historia estos últimos 3 años en Colombia y cómo me reinventé para poder',
       },
       {
         img: 'https://raw.githubusercontent.com/padronjosef/Portfolio-Assets/main/blog/haz%20felices%20a%20tus%20usuarios.webp',
@@ -622,7 +622,7 @@ export const esLang = {
       },
       {
         id: 'course17',
-        name: 'Prework Course: Good Practices and Development Environment',
+        name: 'Pre work Course: Good Practices and Development Environment',
         img: 'https://raw.githubusercontent.com/padronjosef/Portfolio-Assets/main/courses/17%20-%20Curso%20de%20Prework%20Buenas%20Practicas%20y%20Entorno%20de%20Desarrollo%20en%20macOS.webp',
         link: 'https://platzi.com/p/padronjosef/curso/2042-prework-windows/diploma/detalle/',
       },
@@ -754,7 +754,7 @@ export const esLang = {
       },
       {
         id: 'course38',
-        name: 'Videogame Creation Course',
+        name: 'Video game Creation Course',
         img: 'https://raw.githubusercontent.com/padronjosef/Portfolio-Assets/main/courses/38%20-%20Curso%20de%20Creacion%20de%20Videojuegos.webp',
         link: 'https://platzi.com/p/padronjosef/curso/1062-creacion-videojuegos/diploma/detalle/',
       },
@@ -834,7 +834,7 @@ export const esLang = {
   footer: {
     span: "¿Qué es lo próximo?",
     title: "VAMOS A CREAR ALGO GRANDE",
-    message: 'Si te gusta mi trabajo y tienes algún proyecto interesante en el que trabajar, envíame unmail o contáctame a través de mis redes sociales.',
+    message: 'Si te gusta mi trabajo y tienes algún proyecto interesante en el que trabajar, envíame un mail o contáctame a través de mis redes sociales.',
     cta: "Pongámonos en contacto",
     madeBy: "© Hecho con 🤍 por Gaiden",
     social: [

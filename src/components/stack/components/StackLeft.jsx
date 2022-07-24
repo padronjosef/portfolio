@@ -1,6 +1,5 @@
 import React, { useContext } from 'react';
 import { appContext } from '/src/context';
-import { Animation } from '../../helpers';
 
 export function StackLeft({ setTech }) {
   const { language: { stack } } = useContext(appContext);
@@ -8,7 +7,7 @@ export function StackLeft({ setTech }) {
   const handleClick = data => () => setTech(data);
 
   return (
-    <Animation className='stack-left'>
+    <div className='stack-left'>
       {stack.icons.map(data => {
         const { name, img } = data;
         return (
@@ -22,6 +21,6 @@ export function StackLeft({ setTech }) {
           </figure>
         )
       })}
-    </Animation>
+    </div>
   )
 };

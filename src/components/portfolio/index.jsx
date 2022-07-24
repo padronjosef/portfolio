@@ -1,6 +1,6 @@
 import React, { useContext, Fragment, useState, lazy, Suspense } from 'react';
 import { appContext } from '/src/context';
-import { Animation, Spinner } from '../helpers';
+import { Spinner } from '../helpers';
 import './style.scss';
 
 export function Portfolio() {
@@ -20,7 +20,7 @@ export function Portfolio() {
   const handleSection = newSection => () => setRenderSecction(newSection)
 
   return (
-    <Animation id={header.sections[4]} className='portfolio section'>
+    <div id={header.sections[4]} className='portfolio section'>
       <h2>{title}</h2>
 
       <div className='switch'>
@@ -44,6 +44,6 @@ export function Portfolio() {
       <Suspense fallback={<Spinner />} >
         <ToRender />
       </Suspense>
-    </Animation>
+    </div>
   );
 };

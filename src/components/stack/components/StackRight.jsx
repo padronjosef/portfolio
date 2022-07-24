@@ -1,5 +1,4 @@
 import React from 'react';
-import { Animation } from '../../helpers';
 
 export function StackRight({ tech }) {
   const { name, img, p, link } = tech
@@ -7,7 +6,7 @@ export function StackRight({ tech }) {
   const url = name.replaceAll(/\W/g, '')?.toLowerCase()
 
   return (
-    <Animation className='stack-right'>
+    <div className='stack-right'>
       <dl className='stack-right__wrapper'>
         <dt className='stack-right__title'>{name}</dt>
         <img className='stack-right__img' src={img} alt={name} />
@@ -16,6 +15,6 @@ export function StackRight({ tech }) {
           {`https://www.${url}.com`}
         </a>
       </dl>
-    </Animation>
+    </div>
   )
 }

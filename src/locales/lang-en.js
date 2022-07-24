@@ -37,14 +37,14 @@ export const enLang = {
     span: 'Hello, my name is',
     name: 'Jose Padron',
     quote: 'Fake it until you make it',
-    message: 'Frontend & React Native Developer. I Enjoy bulding web aplications, My goal is being a tech lead (TL) in web development.',
+    message: 'Frontend & React Native Developer. I Enjoy building web applications, My goal is being a tech lead (TL) in web development.',
   },
   about: {
     summary: {
       title: 'A short summary about me',
       name: "Hello there! I'm Jose, Frontend & React Native Developer.",
-      description: 'I Enjoy bulding web aplications, My goal is being a tech lead in web development. Shortly after I finished my electronic engineering career, I started my journey in the tech industry having some failures and much more accomplishments, ',
-      footer: "But always working hard to constantly better myself and write great code. I'm a space and videogame fanatic, a retired pianist and a PC hardware lover.",
+      description: 'I Enjoy building web applications, My goal is being a tech lead in web development. Shortly after I finished my electronic engineering career, I started my journey in the tech industry having some failures and much more accomplishments, ',
+      footer: "But always working hard to constantly better myself and write great code. I'm a space and video game fanatic, a retired pianist and a PC hardware lover.",
       subTitle: "This is where I've worked",
       storyLink: 'https://platzi.com/blog/mi-camino-a-platzi/',
       readHere: ' You can read my story here.',
@@ -80,7 +80,7 @@ export const enLang = {
         positions: [
           {
             title: 'Fullstack Web Developer',
-            description: 'Development Web application and SPAs using JavaScript (ECMAScript 6+), React.js, CSS, making deploys in GitHub, Cloundflare, Netlify and designing web interfaces using Adobe XD.'
+            description: 'Development Web application and SPAs using JavaScript (ECMAScript 6+), React.js, CSS, making deploys in GitHub, Cloudflare, Netlify and designing web interfaces using Adobe XD.'
           }
         ],
       },
@@ -99,7 +99,7 @@ export const enLang = {
         time: 'Sep 2017 - Oct 2018',
         positions: [
           {
-            title: 'Computer Asistant',
+            title: 'Computer Assistant',
             description: 'My firsts steps as a frontend developer. I created landing pages using javascript vanilla, html and css.'
           }
         ],
@@ -222,7 +222,7 @@ export const enLang = {
         name: 'Sneak Creative',
         github: 'https://github.com/padronjosef/Sneak-Creative',
         demo: 'https://padronjosef.github.io/Sneak-Creative/',
-        description: 'Technical test where I was challenged to develop an interface using a pregiven design and consuming the api of Unsplash without using any kind of library or framework.',
+        description: 'Technical test where I was challenged to develop an interface using a pre given design and consuming the api of Unsplash without using any kind of library or framework.',
         stack: 'Unsplash API, ES6+',
         img: 'https://raw.githubusercontent.com/padronjosef/Portfolio-Assets/main/code/Sneak%20Creative.webp',
       },
@@ -343,7 +343,7 @@ export const enLang = {
         link: '',
       },
       {
-        name: 'OG lenguaje de programacion',
+        name: 'OG lenguaje de programación',
         img: 'https://raw.githubusercontent.com/padronjosef/Portfolio-Assets/main/designs/OG%20lenguaje%20de%20programacion.webp',
         png: '',
         link: '',
@@ -361,7 +361,7 @@ export const enLang = {
         link: '',
       },
       {
-        name: 'OG PlatziMathChallenge',
+        name: 'OG Platzi MathChallenge',
         img: 'https://raw.githubusercontent.com/padronjosef/Portfolio-Assets/main/designs/OG%20PlatziMathChallenge.webp',
         png: '',
         link: '',
@@ -626,7 +626,7 @@ export const enLang = {
       },
       {
         id: 'course17',
-        name: 'Prework Course: Good Practices and Development Environment',
+        name: 'Pre work Course: Good Practices and Development Environment',
         img: 'https://raw.githubusercontent.com/padronjosef/Portfolio-Assets/main/courses/17%20-%20Curso%20de%20Prework%20Buenas%20Practicas%20y%20Entorno%20de%20Desarrollo%20en%20macOS.webp',
         link: 'https://platzi.com/p/padronjosef/curso/2042-prework-windows/diploma/detalle/',
       },
@@ -758,7 +758,7 @@ export const enLang = {
       },
       {
         id: 'course38',
-        name: 'Videogame Creation Course',
+        name: 'Video game Creation Course',
         img: 'https://raw.githubusercontent.com/padronjosef/Portfolio-Assets/main/courses/38%20-%20Curso%20de%20Creacion%20de%20Videojuegos.webp',
         link: 'https://platzi.com/p/padronjosef/curso/1062-creacion-videojuegos/diploma/detalle/',
       },
