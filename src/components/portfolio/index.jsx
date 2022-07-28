@@ -1,52 +1,71 @@
-import React, { useContext, Fragment, useState, lazy, Suspense } from 'react';
-import { appContext } from '/src/context';
-import { Spinner } from '../helpers';
-import { Animation } from '../helpers';
-import './style.scss';
+import React, {
+  useContext,
+  Fragment,
+  useState,
+  lazy,
+  Suspense,
+  useRef,
+} from "react";
+import { appContext } from "/src/context";
+import { Spinner } from "../helpers";
+import { Animation } from "../helpers";
+import "./style.scss";
 
 export function Portfolio() {
-  const { language: { portfolio, header } } = useContext(appContext);
+  const {
+    goToTop,
+    language: { portfolio, header },
+  } = useContext(appContext);
   const { title, sections } = portfolio;
 
-  const [renderSecction, setRenderSecction] = useState('code');
+  const [renderSection, setRenderSection] = useState("code");
+
+  const section = useRef();
 
   const lazySections = {
-    'code': lazy(() => import('./components/Code')),
-    'ui': lazy(() => import('./components/Uiux')),
-    'assets': lazy(() => import('./components/Design'))
-  }
+    code: lazy(() => import("./components/Code")),
+    ui: lazy(() => import("./components/Uiux")),
+    assets: lazy(() => import("./components/Design")),
+  };
 
-  const ToRender = lazySections[renderSecction]
+  const ToRender = lazySections[renderSection];
 
-  const handleSection = newSection => () => setRenderSecction(newSection)
+  const handleSection = (newSection) => () => {
+    goToTop(section);
+    setRenderSection(newSection);
+  };
 
   return (
-    <div id={header.sections[4]} className='portfolio section'>
+    <div ref={section} id={header.sections[4]} className="portfolio section">
       <Animation>
         <h2>{title}</h2>
 
-        <div className='switch'>
+        <div className="switch">
           {sections.map(({ name, translate }) => (
             <Fragment key={name}>
               <input
-                className='switch__input'
-                type='radio'
+                className="switch__input"
+                type="radio"
                 id={name}
-                name='switchPortfolio'
+                name="switchPortfolio"
                 value={name}
                 defaultChecked={name === sections[0].name}
               />
-              <label className='switch__label' onClick={handleSection(name)} htmlFor={name} >
+              <label
+                className="switch__label"
+                onClick={handleSection(name)}
+                htmlFor={name}
+              >
                 {translate}
               </label>
             </Fragment>
           ))}
         </div>
 
-        <Suspense fallback={<Spinner />} >
+        <Suspense fallback={<Spinner />}>
           <ToRender />
         </Suspense>
       </Animation>
     </div>
   );
-};
+}
