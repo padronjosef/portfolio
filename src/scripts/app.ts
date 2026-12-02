@@ -241,7 +241,9 @@ function init(): void {
     if (target instanceof HTMLInputElement && target.matches('[data-search]')) onSearch(target.value);
   });
   desktopQuery.addEventListener('change', (event) => {
-    // The original resets the lists whenever the desktop/mobile layout changes.
+    // The original resets the lists only when the desktop/mobile layout really changes;
+    // Chrome may fire `change` without a flip (e.g. during a screenshot resize).
+    if (event.matches === state.isDesktop) return;
     state.isDesktop = event.matches;
     state.blogExpanded = false;
     state.studiesExpanded = false;
