@@ -32,3 +32,9 @@ Rebuild the personal portfolio (React 17 + webpack + SCSS, AOS animations, scrol
 
 ## Next step
 Human decisions: push the branch and open the PR, then `npm run deploy` when ready.
+
+## Commits
+- T1: `1ba86bb` docs(odd): record original build baseline for the Astro migration
+- T2 (+T2a assets): `a15b3a0` feat: port the portfolio from React and webpack to Astro with TypeScript
+- T3: `6981caf` fix: reset the lists only when the desktop layout really changes
+- T4: `f96e9af` test: cover i18n, theme, scrollspy and the site end to end; update README
