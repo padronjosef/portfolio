@@ -229,7 +229,7 @@ export const es = {
     "projects": [
       {
         "name": "React portfolio",
-        "github": "https://github.com/padronjosef/Portfolio-React",
+        "github": "https://github.com/padronjosef/portfolio",
         "demo": "https://padronjose.com",
         "description": "Hecho desde cero con React.js, Sass, Webpack, AOS, Cloudflare y Netlify. Es un proyecto en continuo desarrollo ya que implemento todos los nuevos conocimientos, tecnologías y técnicas adquiridas.",
         "stack": "React, Sass, webpack",

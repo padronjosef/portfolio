@@ -8,7 +8,7 @@ This project shows my experience, featured projects, studies and articles, and l
 - Sass for the styles (`src/styles/`), with the same class names, variables, animations and breakpoints as the original React version.
 - [AOS](https://github.com/michalsnik/aos) for the scroll animations.
 - Vitest for unit tests and Playwright (system Chrome) for end-to-end tests.
-- GitHub Pages for hosting, with the custom domain in `CNAME`.
+- Cloudflare Workers (static assets) for hosting, configured in `wrangler.jsonc`.
 
 Every image and icon lives in `public/assets/`; the site does not load assets from other hosts (only the Google Fonts stylesheets).
 
@@ -25,7 +25,6 @@ Requires Node 22.23.4 or newer.
 | `npm run check` | Type-checks the project with `astro check`. |
 | `npm test` | Runs the Vitest unit tests. |
 | `npm run test:e2e` | Builds the site, serves it with `astro preview` on a free port and runs the Playwright tests with the Chrome installed on the system. |
-| `npm run deploy` | Builds, copies `CNAME` into `dist/` and publishes `dist/` to the `gh-pages` branch. |
 
 ## How language and theme work
 
@@ -38,7 +37,13 @@ The page has one URL. English is rendered in the HTML and Spanish ships in a `<t
 
 ## Deploy
 
-`npm run deploy` runs the build, copies `CNAME` into `dist/` and publishes it with `gh-pages -d dist --nojekyll` (`--nojekyll` keeps GitHub Pages from ignoring the `_astro/` folder). If you fork it, change `site` in `astro.config.mjs`, `homepage` in `package.json` and the domain in `CNAME`.
+The site is deployed on Cloudflare Workers (static assets) from GitHub:
+
+- Every push to `main` triggers a build on Cloudflare (`npm run build`) followed by `npx wrangler deploy`, which publishes `dist/` as configured in `wrangler.jsonc`.
+- Node version is pinned in `.node-version`.
+- The custom domain `padronjose.com` is attached to the Worker in the Cloudflare dashboard (Settings → Domains & Routes).
+
+If you fork it, change `site` in `astro.config.mjs`, `homepage` in `package.json` and `name` in `wrangler.jsonc`.
 
 #### Feel free to fork it :)
 

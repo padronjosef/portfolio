@@ -12,9 +12,7 @@
     "preview": "astro preview",
     "check": "astro check",
     "test": "vitest run",
-    "test:e2e": "playwright test",
-    "predeploy": "npm run build",
-    "deploy": "cp CNAME dist/CNAME && gh-pages -d dist --nojekyll"
+    "test:e2e": "playwright test"
   },
   "engines": {
     "node": ">=22.23.4"
@@ -28,7 +26,6 @@
     "@playwright/test": "^1.65.2",
     "@types/aos": "^3.0.8",
     "@types/node": "^22.20.7",
-    "gh-pages": "^6.3.0",
     "jsdom": "^31.0.1",
     "sass": "^1.108.2",
     "typescript": "^6.0.3",
