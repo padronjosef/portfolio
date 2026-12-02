@@ -1,0 +1,17 @@
+---
+import type { Dictionary } from '../i18n';
+import Animation from './helpers/Animation.astro';
+
+interface Props {
+  dict: Dictionary;
+}
+const { span, name, quote, message } = Astro.props.dict.main;
+---
+<Animation id="Main" class="main section hero">
+  <div class="hero">
+    <span class="hero__span">{span}</span>
+    <h1 class="hero__title">{name}</h1>
+    <q class="hero__quote" cite={quote}>{quote}</q>
+    <p class="hero__messege">{message}</p>
+  </div>
+</Animation>

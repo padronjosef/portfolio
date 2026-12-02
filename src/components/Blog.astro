@@ -1,0 +1,29 @@
+---
+import type { Dictionary } from '../i18n';
+import Animation from './helpers/Animation.astro';
+import BtnShow from './helpers/BtnShow.astro';
+
+interface Props {
+  dict: Dictionary;
+}
+const { dict } = Astro.props;
+const { title, articles } = dict.blog;
+---
+<div id={dict.header.sections[5]} class="blog section" data-blog>
+  <Animation>
+    <h2>{title}</h2>
+    <div class="blog__wrapper" data-list="blog">
+      {articles.map(({ link, img, title: articleTitle, time, paragraph }, index) => (
+        <a href={link} target="__black" class="article">
+          <figure class="article__figure"><img class="article__img" src={img} alt={articleTitle} loading={index < 3 ? 'eager' : 'lazy'} /></figure>
+          <div class="article__details">
+            <time class="article__time">{time}</time>
+            <h3 class="article__title">{articleTitle}</h3>
+            <p class="article__text">{paragraph}</p>
+          </div>
+        </a>
+      ))}
+    </div>
+    <BtnShow viewMore={dict.ViewMore} value={articles.length} section="blog" />
+  </Animation>
+</div>

@@ -1,0 +1,22 @@
+// Visibility rules that replace the conditional rendering of the React version.
+// The initial counts match the original: 3 articles on desktop and all but the
+// last one on mobile; 14 certificates on desktop and 9 on mobile.
+
+.is-hidden {
+  display: none !important;
+}
+
+@media screen and (min-width: 769px) {
+  .blog__wrapper:not([data-expanded]) > .article:nth-child(n + 4),
+  .courses:not([data-expanded]):not([data-filtering]) > .tooltip:nth-child(n + 15) {
+    display: none;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .blog__wrapper > .article:last-child,
+  .blog [data-btn-show],
+  .courses:not([data-expanded]):not([data-filtering]) > .tooltip:nth-child(n + 10) {
+    display: none;
+  }
+}

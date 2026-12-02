@@ -1,0 +1,28 @@
+---
+import type { Dictionary } from '../i18n';
+import { stackLinkText } from '../lib/lists';
+import Animation from './helpers/Animation.astro';
+
+interface Props {
+  dict: Dictionary;
+}
+const { dict } = Astro.props;
+const { title, icons } = dict.stack;
+const first = icons[0]!;
+---
+<div id={dict.header.sections[3]} class="stack section">
+  <Animation class="stack__wrapper">
+    <h2>{title}</h2>
+    <div class="stack-left">
+      {icons.map((tech, index) => <figure class="stack-left__figure"><img class="stack-left__img" src={tech.img} alt={tech.name} data-tech={index} data-tech-p={tech.p} data-tech-link={tech.link} /></figure>)}
+    </div>
+    <div class="stack-right">
+      <dl class="stack-right__wrapper">
+        <dt class="stack-right__title" data-tech-field="name">{first.name}</dt>
+        <img class="stack-right__img" src={first.img} alt={first.name} data-tech-field="img" />
+        <dd class="stack-right__details" data-tech-field="p">{first.p}</dd>
+        <a class="stack-right__link" href={first.link} rel="noreferrer" target="_blank" data-tech-field="link">{stackLinkText(first.name)}</a>
+      </dl>
+    </div>
+  </Animation>
+</div>

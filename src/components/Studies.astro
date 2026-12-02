@@ -1,0 +1,27 @@
+---
+import type { Dictionary } from '../i18n';
+import { STUDIES_INITIAL_DESKTOP } from '../lib/lists';
+import Animation from './helpers/Animation.astro';
+import BtnShow from './helpers/BtnShow.astro';
+import NotFound from './helpers/NotFound.astro';
+import Tooltip from './helpers/Tooltip.astro';
+
+interface Props {
+  dict: Dictionary;
+}
+const { dict } = Astro.props;
+const { certificates, title, placeholder } = dict.studies;
+---
+<div id={dict.header.sections[6]} class="section studies" data-studies>
+  <Animation>
+    <h2 class="studies__title">{title}</h2>
+    <input class="studies__search" type="search" placeholder={placeholder} data-search />
+    <div class="courses" data-list="studies">
+      {certificates.map(({ link, img, name }, index) => (
+        <Tooltip text={name}><a class="certificate" target="__blank" href={link}><img class="certificate__img" src={img} alt={name} loading={index < STUDIES_INITIAL_DESKTOP ? 'eager' : 'lazy'} /></a></Tooltip>
+      ))}
+    </div>
+    <BtnShow viewMore={dict.ViewMore} value={certificates.length} section="studies" />
+    <NotFound />
+  </Animation>
+</div>

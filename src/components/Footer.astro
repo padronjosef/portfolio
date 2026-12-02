@@ -1,0 +1,22 @@
+---
+import type { Dictionary } from '../i18n';
+import Animation from './helpers/Animation.astro';
+
+interface Props {
+  dict: Dictionary;
+}
+const { dict } = Astro.props;
+const { span, title, message, cta, madeBy, social } = dict.footer;
+---
+<div class="background-div" id={dict.header.sections[7]}>
+  <Animation class="footer">
+    <span class="footer__span">{span}</span>
+    <h2 class="footer__title">{title}</h2>
+    <p class="footer__messege">{message}</p>
+    <a class="footer__btn btn" href={`mailto:${dict.email}`}>{cta}</a>
+    <ul class="social">
+      {social.map(({ link, img, name }) => <li class="social__item"><a class="social__link" rel="noreferrer" href={link} target="_blank"><img class="social__img" src={img} alt={name} />{name}</a></li>)}
+    </ul>
+    <div class="copy-write"><p class="copy-write__message">{madeBy}</p></div>
+  </Animation>
+</div>

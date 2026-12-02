@@ -1,0 +1,11 @@
+---
+import { btnShowLabel } from '../../lib/lists';
+
+interface Props {
+  viewMore: string;
+  value: number;
+  section: 'blog' | 'studies';
+}
+const { viewMore, value, section } = Astro.props;
+---
+<button type="button" class="btn" data-btn-show={section} data-view-more={viewMore} data-value={value}>{btnShowLabel(viewMore, value, true)}</button>

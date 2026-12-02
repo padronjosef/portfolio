@@ -1,0 +1,28 @@
+---
+// The whole page for one language, in the same order as the original <App>.
+import { dictionaries, type Lang } from '../i18n';
+import About from './About.astro';
+import Blog from './Blog.astro';
+import BurgerBtn from './BurgerBtn.astro';
+import Footer from './Footer.astro';
+import Header from './Header.astro';
+import Main from './Main.astro';
+import Portfolio from './Portfolio.astro';
+import Stack from './Stack.astro';
+import Studies from './Studies.astro';
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const dict = dictionaries[lang];
+---
+<BurgerBtn />
+<Header dict={dict} lang={lang} />
+<Main dict={dict} />
+<About dict={dict} />
+<Stack dict={dict} />
+<Portfolio dict={dict} externalLinkIcon="/assets/icon-external-link.svg" />
+<Blog dict={dict} />
+<Studies dict={dict} />
+<Footer dict={dict} />

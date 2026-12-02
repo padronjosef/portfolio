@@ -1,0 +1,46 @@
+---
+import type { Dictionary } from '../i18n';
+import Animation from './helpers/Animation.astro';
+
+interface Props {
+  dict: Dictionary;
+  externalLinkIcon: string;
+}
+const { dict, externalLinkIcon } = Astro.props;
+const { title, sections, projects, designs, uxix, behance } = dict.portfolio;
+const firstSection = sections[0]?.name;
+---
+<div id={dict.header.sections[4]} class="portfolio section" data-portfolio>
+  <Animation>
+    <h2>{title}</h2>
+    <div class="switch">
+      {sections.map(({ name, translate }) => <Fragment><input class="switch__input" type="radio" id={name} name="switchPortfolio" value={name} checked={name === firstSection} /><label class="switch__label" data-panel-target={name} for={name}>{translate}</label></Fragment>)}
+    </div>
+    <Animation class="projects__code" data-panel="code">
+      {projects.slice(0, 5).map(({ name, demo, description, stack, img, github }) => (
+        <div class="project">
+          <div class="project__details">
+            <div class="project__header">
+              <h3 class="project__title">{name}</h3>
+              <a href={github} target="__black" class="project__link"><span>code</span><img class="project__external-link-icon" src={externalLinkIcon} alt={github} /></a>
+            </div>
+            <div class="project__description">
+              <p class="project__paragraft">{description}</p>
+              <span class="project__stack">{stack}</span>
+            </div>
+          </div>
+          <a class="project__figure" href={demo} target="__black"><img class="project__img" src={img} alt={name} /></a>
+        </div>
+      ))}
+    </Animation>
+    <Animation class="projects is-hidden" data-panel="ui">
+      {uxix.slice(0, 5).map(({ link, img, name }) => <a class="projects__figure" href={link} target="__black"><img class="projects__img" src={img} alt={name} loading="lazy" /></a>)}
+    </Animation>
+    <Animation class="center is-hidden" data-panel="assets">
+      <div class="projects">
+        {designs.slice(0, 9).map(({ img, name }) => <figure class="projects__figure"><img class="projects__img" src={img} alt={name} loading="lazy" /></figure>)}
+      </div>
+      <a class="btn" target="_blank" href={behance}>{dict.ViewMore}</a>
+    </Animation>
+  </Animation>
+</div>

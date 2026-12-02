@@ -1,0 +1,27 @@
+---
+import type { Dictionary, Lang } from '../i18n';
+import { menuSections } from '../i18n';
+
+interface Props {
+  dict: Dictionary;
+  lang: Lang;
+}
+const { dict, lang } = Astro.props;
+const { logo, resume, moon, sun, english, spanish } = dict.header;
+const flag = lang === 'en' ? english : spanish;
+---
+<header id="header" class="header" data-header>
+  <nav class="navbar">
+    <a href="#top" class="logo"><img class="logo__img" src={logo.img} alt={logo.alt} /></a>
+    <ul class="menu" data-menu>
+      {menuSections(dict).map((item) => <li class="menu__item" data-spy={item}><a href={`#${item}`} class="menu__link capitalize">{item}</a></li>)}
+    </ul>
+    <div class="header__complements">
+      <div class="header__icons">
+        <div class="langBtn"><span class="langBtn__filter" data-lang-toggle></span><img class="langBtn__icon" src={flag.url} alt={flag.text} /></div>
+        <img class="header__theme" data-theme-toggle src={moon.src} alt={moon.alt} data-moon-src={moon.src} data-moon-alt={moon.alt} data-sun-src={sun.src} data-sun-alt={sun.alt} />
+      </div>
+      <a class="header__resume" href={resume.url}>{resume.text}</a>
+    </div>
+  </nav>
+</header>

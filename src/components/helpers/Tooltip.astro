@@ -1,0 +1,7 @@
+---
+interface Props {
+  text: string;
+}
+const { text } = Astro.props;
+---
+<div class="tooltip"><slot /><span class="tooltip__text">{text}</span></div>

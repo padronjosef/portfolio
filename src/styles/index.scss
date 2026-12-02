@@ -1,0 +1,19 @@
+// Global stylesheet. Module order mirrors the CSS bundle of the original webpack
+// build (component styles first, then the shared base), so the cascade is identical.
+@use 'variables';
+@use 'components/burgerBtn';
+@use 'components/btnShow';
+@use 'components/tooltip';
+@use 'components/notFound';
+@use 'components/about';
+@use 'components/main';
+@use 'components/blog';
+@use 'components/footer';
+@use 'components/header';
+@use 'components/portfolio';
+@use 'components/stack';
+@use 'components/studies';
+@use 'animations';
+@use 'responsive';
+@use 'base';
+@use 'behavior';

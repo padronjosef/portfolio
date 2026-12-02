@@ -1,0 +1,23 @@
+---
+// 404 illustration shown when the certificate search has no results.
+const three = [0, 1, 2];
+const four = [0, 1, 2, 3];
+const meteors = ['meteor-container', 'meteor-container-2', 'meteor-container-3', 'meteor-container-4'];
+---
+<div class="notFound is-hidden" data-not-found>
+  <div class="stars-container">
+    {[0, 1, 2, 3, 4].map(() => <div class="stars">{three.map(() => <div />)}</div>)}
+    {[0, 1, 2, 3, 4, 5].map(() => <div class="stars-2" />)}
+  </div>
+  <div class="moon" />
+  <div class="planet-container">
+    <div class="planet-ring2" />
+    <div class="planet" />
+    <div class="shine" />
+    <div class="shine-2" />
+    <div class="planet-ring" />
+    <div class="planet-crater" />
+  </div>
+  {meteors.map((name) => <div class={name}>{four.map(() => <div />)}</div>)}
+  <p class="text">404</p>
+</div>

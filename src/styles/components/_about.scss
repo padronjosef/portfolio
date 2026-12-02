@@ -1,0 +1,82 @@
+.about {
+  background-color: transparent;
+  > div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+.about__resume {
+  max-width: 750px;
+  margin-bottom: 2rem;
+  p {
+    margin-bottom: 10px;
+    a {
+      color: var(--color-primary);
+    }
+  }
+}
+
+.experience-wrapper {
+  margin-top: 2rem;
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  font-family: var(--font-primary);
+}
+
+.experience {
+  display: flex;
+  flex-direction: column;
+  width: 30%;
+
+  &__input[type="radio"] {
+    opacity: 0;
+    position: fixed;
+    width: 0;
+    
+    &[type="radio"]:checked + label {
+      border-left: 0.25rem solid var(--color-primary);
+      border-radius: 0 0.25rem 0.25rem 0;
+      background-color: var(--color-primary-button);
+      display: block;
+      color: var(--color-secondary);
+    }
+  }
+  &__label {
+    display: inline-block;
+    padding: 1rem;
+    font-size: 18px;
+    color: var(--color-primary);
+    cursor: pointer;
+    border-left: 3px solid var(--color-neutral);
+    font-family: var(--font-secondary);
+    font-weight: bold;
+  }
+}
+
+.company {
+  max-width: 60%;
+  width: 100%;
+  &__name {
+    font-size: 22px;
+    color: var(--color-primary);
+    font-family: var(--font-secondary);
+    font-weight: bold;
+  }
+  &__time {
+    font-size: 12px;
+  }
+  &__job-title {
+    font-size: 16px;
+    margin-left: 0.5rem;
+    margin-top: 1rem;
+    margin-bottom: 0.5rem;
+  }
+  &__job-description {
+    font-size: 14px;
+    margin-left: 1.5rem;
+    color: var(--color-neutral);
+  }
+}

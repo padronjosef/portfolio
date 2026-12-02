@@ -1,0 +1,49 @@
+.studies {
+  > div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    .studies__title {
+      margin-bottom: 1rem;
+      max-width: 350px;
+      width: 100%;
+    }
+    .studies__search {
+      max-width: 350px;
+      width: 100%;
+    }
+  }
+}
+
+.courses {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  margin-bottom: 2rem;
+  // max-width: 600px;
+}
+
+.certificate {
+  max-width: 80px;
+  padding: 0.25rem;
+  display: flex;
+  align-items: center;
+  border-radius: 50%;
+  background-color: var(--color-tertiary);
+
+  &__img {
+    width: 100%;
+    cursor: pointer;
+    filter: grayscale(100%);
+  }
+
+  // &__name {
+  //   font-size: 18px;
+  //   margin-left: 12px;
+  //   white-space: nowrap;
+  //   overflow: hidden;
+  //   text-overflow: ellipsis;
+  // }
+}
