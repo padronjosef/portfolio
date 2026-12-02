@@ -2,7 +2,9 @@
 import Site from '../components/Site.astro';
 import { DEFAULT_LANG, LANG_KEY } from '../i18n';
 import Layout from '../layouts/Layout.astro';
-import { THEME_KEY, THEMES } from '../lib/theme';
+import { nextTheme, THEME_KEY } from '../lib/theme';
+
+const LIGHT_THEME = nextTheme('dark');
 ---
 <Layout>
   <div id="theme" class="theme theme--animation">
@@ -13,7 +15,7 @@ import { THEME_KEY, THEMES } from '../lib/theme';
     Before the first paint: keep a pristine copy of the English markup and, when
     Spanish is stored, swap it in. Fail-open: any error leaves English rendered.
   -->
-  <script is:inline define:vars={{ LANG_KEY, THEME_KEY, DEFAULT_LANG, THEMES }}>
+  <script is:inline define:vars={{ LANG_KEY, THEME_KEY, DEFAULT_LANG, LIGHT_THEME }}>
     try {
       var theme = document.getElementById('theme');
       var lang = localStorage.getItem(LANG_KEY) || DEFAULT_LANG;
@@ -28,8 +30,9 @@ import { THEME_KEY, THEMES } from '../lib/theme';
         theme.replaceChildren(spanish);
         document.documentElement.lang = 'es';
       }
+      // The server renders the moon icon; show the sun when the light theme is stored.
       var storedTheme = localStorage.getItem(THEME_KEY);
-      if (THEMES.indexOf(storedTheme) > 0) {
+      if (storedTheme === LIGHT_THEME) {
         var icon = theme.querySelector('[data-theme-toggle]');
         icon.setAttribute('src', icon.getAttribute('data-sun-src'));
         icon.setAttribute('alt', icon.getAttribute('data-sun-alt'));

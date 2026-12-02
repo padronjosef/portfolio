@@ -1,21 +1,45 @@
-# My personal portoflio :briefcase:
+# My personal portfolio :briefcase:
 
-This project has the purpose of show out my experience, featured projects, studies, articles and supply all my contact methods.
+This project shows my experience, featured projects, studies and articles, and lists all my contact methods. It is live at [padronjose.com](https://padronjose.com).
 
-Made from scratch with React.js, Sass, Webpack, AOS and GH-Pages, it is a project on continuous development because I'm always implementing all the new technologies and techniques that I'm learning on it.
+## Stack
 
-# How to run the project.
+- [Astro](https://astro.build) 7 with strict TypeScript, static output, no UI framework.
+- Sass for the styles (`src/styles/`), with the same class names, variables, animations and breakpoints as the original React version.
+- [AOS](https://github.com/michalsnik/aos) for the scroll animations.
+- Vitest for unit tests and Playwright (system Chrome) for end-to-end tests.
+- GitHub Pages for hosting, with the custom domain in `CNAME`.
 
-1. Run the command `npm run install` : to inicialize the project dependencies.
-2. Run the command `npm run start` : to start the development environment.
-3. Run the command `npm run build` : for compile the project.
-4. Run the command `npm run deploy` : if you want to build and deploy the project to your github page just be aware of changing the "homepage" in package.json and the text in the CNAME files.
+Every image and icon lives in `public/assets/`; the site does not load assets from other hosts (only the Google Fonts stylesheets).
 
-# Dependencies.
+## Scripts
 
-- NPM 4.0.3
-- Node 15.10.0
+Requires Node 22.23.4 or newer.
 
-#### Feel free of fork it :)
+| Command | What it does |
+| --- | --- |
+| `npm install` | Installs the dependencies. |
+| `npm run dev` | Starts the development server. |
+| `npm run build` | Builds the static site into `dist/`. |
+| `npm run preview` | Serves `dist/` locally. |
+| `npm run check` | Type-checks the project with `astro check`. |
+| `npm test` | Runs the Vitest unit tests. |
+| `npm run test:e2e` | Builds the site, serves it with `astro preview` on a free port and runs the Playwright tests with the Chrome installed on the system. |
+| `npm run deploy` | Builds, copies `CNAME` into `dist/` and publishes `dist/` to the `gh-pages` branch. |
 
-Make with :heart: by [@padronjosef](https://github.com/padronjosef)
+## How language and theme work
+
+The page has one URL. English is rendered in the HTML and Spanish ships in a `<template>` on the same page; the content of both languages lives in `src/i18n/` (`en.ts`, `es.ts`), typed by `Dictionary` so a missing key fails `npm run check`.
+
+- **Language**: stored in `localStorage` under `lang` (`en` by default). A small inline script swaps in the Spanish markup before the first paint when `es` is stored; the flag button in the header toggles it later. If storage or the script fails, the English page stays.
+- **Theme**: stored in `localStorage` under `color-theme` (`dark` by default, `less-dark-theme` for the light one) and applied as `data-color-theme` on `<html>` by an inline script in `<head>`, so there is no flash of the wrong theme. The moon/sun icon in the header toggles it.
+- **Menu highlighting**: `src/lib/scrollspy.ts` uses an IntersectionObserver to mark the menu item of the section in view.
+- **Client behavior** (burger menu, tabs, "View all" lists, certificate search): `src/scripts/app.ts`.
+
+## Deploy
+
+`npm run deploy` runs the build, copies `CNAME` into `dist/` and publishes it with `gh-pages -d dist --nojekyll` (`--nojekyll` keeps GitHub Pages from ignoring the `_astro/` folder). If you fork it, change `site` in `astro.config.mjs`, `homepage` in `package.json` and the domain in `CNAME`.
+
+#### Feel free to fork it :)
+
+Made with :heart: by [@padronjosef](https://github.com/padronjosef)
